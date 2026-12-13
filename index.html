@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Malvo App — launcher Minecraft</title>
+<meta name="description" content="Malvo App — szybki launcher Minecraft z paczkami Malvo, modami z Modrinth, skinami 3D i automatycznymi aktualizacjami." />
+<meta property="og:title" content="Malvo App — launcher Minecraft" />
+<meta property="og:description" content="Paczki Malvo jednym kliknięciem, mody z Modrinth, skiny 3D i automatyczne aktualizacje." />
+<meta property="og:image" content="assets/og.jpg" />
+<meta name="theme-color" content="#0a0a0d" />
+<link rel="icon" href="assets/logo.png" />
+<style>
+  :root {
+    --bg: #0a0a0d; --panel: #111116; --line: rgba(255,255,255,.08);
+    --text: #e8e8ee; --muted: #8a8a96; --accent: #cba6f7; --accent-hi: #f0a0b4; --accent-lo: #e0566e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: Inter, "Segoe UI", system-ui, sans-serif; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+
+  /* ── Top bar ── */
+  .nav { position: fixed; inset: 0 0 auto 0; z-index: 10; height: 64px; display: flex; align-items: center; padding: 0 clamp(20px, 5vw, 56px);
+         background: rgba(10,10,13,.55); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,.04); }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: 3px; font-size: 18px; }
+  .brand img { width: 30px; height: 30px; }
+  .nav nav { margin-left: auto; display: flex; gap: 6px; }
+  .nav nav a { padding: 8px 14px; border-radius: 8px; font-size: 14px; color: #b8b8c2; transition: color .15s, background .15s; }
+  .nav nav a:hover { color: #fff; background: rgba(255,255,255,.06); }
+
+  /* ── Hero ── */
+  .hero { position: relative; min-height: 100vh; display: flex; align-items: center; overflow: hidden; padding: 120px clamp(20px, 6vw, 80px) 80px; }
+  .hero-bg { position: absolute; inset: -3%; background: url(assets/bg.jpg) center 38% / cover no-repeat; filter: saturate(.9) brightness(.55); animation: drift 50s ease-in-out infinite alternate; }
+  .hero::after { content: ""; position: absolute; inset: 0; background:
+      radial-gradient(ellipse 80% 70% at 30% 45%, rgba(10,10,13,.25), rgba(10,10,13,.85) 70%),
+      linear-gradient(180deg, rgba(10,10,13,.3) 0%, rgba(10,10,13,0) 30%, rgba(10,10,13,.9) 88%, var(--bg) 100%); }
+  @keyframes drift { from { transform: scale(1) } to { transform: scale(1.06) translateY(-1%) } }
+  .hero-inner { position: relative; z-index: 1; max-width: 1180px; width: 100%; margin: 0 auto; display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 20px; font-size: 13px; font-weight: 600;
+         background: rgba(203,166,247,.12); border: 1px solid rgba(203,166,247,.3); color: var(--accent); margin-bottom: 20px; }
+  .tag i { width: 7px; height: 7px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 10px #4ade80; }
+  h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1.02; font-weight: 800; letter-spacing: -2px; color: #fff; }
+  h1 span { background: linear-gradient(90deg, var(--accent), var(--accent-hi)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { margin-top: 20px; font-size: clamp(16px, 1.6vw, 19px); color: #c4c4ce; max-width: 560px; }
+  .cta { margin-top: 34px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+  .btn { display: inline-flex; align-items: center; gap: 12px; height: 56px; padding: 0 28px; border-radius: 12px; font-weight: 800; font-size: 16px; letter-spacing: .3px; transition: transform .15s, filter .15s, box-shadow .15s; }
+  .btn svg { width: 22px; height: 22px; }
+  .btn-main { color: #fff; background: linear-gradient(180deg, var(--accent-hi), var(--accent-lo)); box-shadow: 0 10px 34px rgba(224,86,110,.35); }
+  .btn-main:hover { transform: translateY(-2px); filter: brightness(1.07); box-shadow: 0 14px 40px rgba(224,86,110,.45); }
+  .btn-main small { display: block; font-size: 12px; font-weight: 600; opacity: .85; letter-spacing: 0; }
+  .btn-ghost { height: 56px; color: #e8e8ee; border: 1px solid rgba(255,255,255,.16); background: rgba(10,10,13,.4); backdrop-filter: blur(8px); }
+  .btn-ghost:hover { border-color: rgba(203,166,247,.5); }
+  .meta { margin-top: 16px; font-size: 13px; color: var(--muted); }
+  .meta b { color: #cfcfd8; font-weight: 600; }
+  .fox { justify-self: center; width: min(340px, 80%); filter: drop-shadow(0 30px 50px rgba(0,0,0,.6)); animation: hop 4.5s ease-in-out infinite; }
+  @keyframes hop { 0%,100% { transform: translateY(0) rotate(0) } 50% { transform: translateY(-14px) rotate(-2deg) } }
+
+  /* ── Sections ── */
+  section.block { max-width: 1180px; margin: 0 auto; padding: 90px clamp(20px, 6vw, 80px) 40px; }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); }
+  h2 { margin-top: 10px; font-size: clamp(28px, 3.4vw, 40px); font-weight: 800; letter-spacing: -1px; color: #fff; }
+  .sub { margin-top: 10px; color: var(--muted); max-width: 620px; }
+  .grid { margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { padding: 24px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); transition: border-color .2s, transform .2s; }
+  .card:hover { border-color: rgba(203,166,247,.35); transform: translateY(-3px); }
+  .card .ico { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(203,166,247,.12); color: var(--accent); margin-bottom: 16px; }
+  .card .ico svg { width: 22px; height: 22px; }
+  .card h3 { font-size: 17px; color: #fff; margin-bottom: 6px; }
+  .card p { font-size: 14px; color: var(--muted); }
+
+  .versions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .versions span { padding: 9px 16px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); font-weight: 700; font-size: 14px; }
+  .versions span em { font-style: normal; color: var(--muted); font-weight: 500; margin-left: 6px; }
+
+  .changes { margin-top: 30px; padding: 26px 28px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent-lo); }
+  .changes header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 12px; }
+  .changes header b { font-size: 18px; color: #fff; }
+  .changes header span { font-size: 13px; color: var(--muted); }
+  .changes ul { margin-left: 20px; display: grid; gap: 6px; color: #c8c8d2; font-size: 15px; }
+
+  .steps { margin-top: 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: s; }
+  .steps div { padding: 22px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); }
+  .steps div::before { counter-increment: s; content: counter(s); display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(224,86,110,.15); color: var(--accent-hi); font-weight: 800; margin-bottom: 12px; }
+  .steps b { display: block; color: #fff; margin-bottom: 4px; }
+  .steps p { font-size: 14px; color: var(--muted); }
+
+  footer { margin-top: 80px; padding: 34px clamp(20px, 6vw, 80px) 44px; border-top: 1px solid var(--line); color: #6e6e7a; font-size: 13px; }
+  footer .row { max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+
+  @media (max-width: 880px) {
+    .hero-inner { grid-template-columns: 1fr; }
+    .fox { display: none; }
+    .grid, .steps { grid-template-columns: 1fr; }
+    .nav nav a:not(.dl) { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .hero-bg, .fox { animation: none; } }
+</style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#"><img src="assets/logo.png" alt="" />MALVO</a>
+    <nav>
+      <a href="#funkcje">Funkcje</a>
+      <a href="#zmiany">Co nowego</a>
+      <a href="#instalacja">Instalacja</a>
+      <a class="dl" href="#" data-dl>Pobierz</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-inner">
+        <div>
+          <div class="tag"><i></i><span id="tagText">Nowa wersja już dostępna</span></div>
+          <h1>Minecraft<br />w stylu <span>Malvo</span>.</h1>
+          <p class="lead">Szybki launcher z paczkami Malvo, modami z Modrinth, podglądem skinów 3D i automatycznymi aktualizacjami. Po polsku, bez reklam i bez zbędnych kliknięć.</p>
+          <div class="cta">
+            <a class="btn btn-main" href="#" data-dl>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5l7.5-1v7H3zm0 13l7.5 1v-7H3zm8.5 1.2L21 21v-8.5h-9.5zm0-15.4V11.5H21V3z"/></svg>
+              <span>Pobierz dla Windows<small id="dlMeta">najnowsza wersja</small></span>
+            </a>
+            <a class="btn btn-ghost" href="#funkcje">Zobacz funkcje</a>
+          </div>
+          <p class="meta">Windows 10 i 11 (64-bit) · <b>bez uprawnień administratora</b><span id="dlDate"></span></p>
+        </div>
+        <img class="fox" src="assets/logo.png" alt="Lis Malvo" />
+      </div>
+    </div>
+
+    <section class="block" id="funkcje">
+      <div class="eyebrow">Funkcje</div>
+      <h2>Wszystko, czego potrzebujesz do gry</h2>
+      <p class="sub">Malvo App łączy gotowe paczki Malvo z pełną swobodą: stwórz własną instancję, zaimportuj paczkę albo wybierz jedną z tysięcy z Modrinth.</p>
+      <div class="grid">
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3>Paczki Malvo</h3><p>Jedno kliknięcie instaluje i uruchamia grę z nakładką Malvo. Aktualizacje paczek przychodzą same.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div><h3>Własne instancje</h3><p>Vanilla, Fabric lub Quilt na dowolnej wersji. Import plików .mrpack i gotowe paczki z Modrinth.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div><h3>Mody z Modrinth</h3><p>Wyszukiwarka modów, shaderów i paczek zasobów z instalacją zależności jednym kliknięciem.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M16 3l5 3-2 4-2-1v12H7V9L5 10 3 6l5-3a4 4 0 008 0z"/></svg></div><h3>Garderoba 3D</h3><p>Podgląd skina w 3D, biblioteka skinów, peleryny i import skina po nicku gracza.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div><h3>Automatyczne aktualizacje</h3><p>Launcher sam sprawdza nowe wersje i aktualizuje się jednym kliknięciem, z kontrolą sumy pliku.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div><h3>Java bez kombinowania</h3><p>Właściwa Java (8, 17, 21) pobiera się automatycznie dla każdej wersji gry.</p></div>
+      </div>
+      <div class="versions">
+        <span>26.3 <em>Fabric</em></span><span>1.21.11 <em>Fabric</em></span><span>1.20.1 <em>Fabric</em></span><span>1.8.9 <em>Legacy Fabric</em></span>
+      </div>
+    </section>
+
+    <section class="block" id="zmiany">
+      <div class="eyebrow">Co nowego</div>
+      <h2 id="chTitle">Ostatnia aktualizacja</h2>
+      <div class="changes">
+        <header><b id="chVer">Malvo App</b><span id="chDate"></span></header>
+        <ul id="chList"><li>Wczytywanie listy zmian…</li></ul>
+      </div>
+    </section>
+
+    <section class="block" id="instalacja">
+      <div class="eyebrow">Instalacja</div>
+      <h2>Trzy kroki do gry</h2>
+      <div class="steps">
+        <div><b>Pobierz instalator</b><p>Kliknij „Pobierz dla Windows”. Plik pochodzi z wydań Malvo na GitHubie.</p></div>
+        <div><b>Uruchom i wybierz tryb</b><p>Instalacja, naprawa albo deinstalacja — zawsze do wyboru. Jeśli Windows pokaże ostrzeżenie SmartScreen, kliknij „Więcej informacji” → „Uruchom mimo to”.</p></div>
+        <div><b>Zaloguj się i graj</b><p>Zaloguj się kontem Microsoft z Minecraft: Java Edition, wybierz wersję i kliknij GRAJ.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="row">
+      <span>© <span id="year"></span> Malvo · <a href="https://github.com/VasstOFC/malvo-app/releases" style="color:#a8a8b4">Wszystkie wydania</a></span>
+      <span>Malvo App nie jest oficjalnym produktem Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft ani z nimi powiązany.</span>
+    </div>
+  </footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear()
+  const RELEASES = 'https://github.com/VasstOFC/malvo-app/releases/latest'
+  document.querySelectorAll('[data-dl]').forEach(a => a.href = RELEASES)
+  const fmtDate = d => { try { return new Date(d).toLocaleDateString('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' }) } catch { return d } }
+  fetch('latest.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject()).then(l => {
+    document.querySelectorAll('[data-dl]').forEach(a => a.href = l.url)
+    const mb = l.size ? ` · ${Math.round(l.size / 1048576)} MB` : ''
+    document.getElementById('dlMeta').textContent = `wersja ${l.version}${mb}`
+    document.getElementById('tagText').textContent = `Malvo App ${l.version} już dostępny`
+    if (l.date) document.getElementById('dlDate').textContent = ' · wydano ' + fmtDate(l.date)
+    document.getElementById('chVer').textContent = `Malvo App ${l.version}`
+    document.getElementById('chDate').textContent = l.date ? fmtDate(l.date) : ''
+    const ul = document.getElementById('chList'); ul.innerHTML = ''
+    ;(l.notes || []).forEach(n => { const li = document.createElement('li'); li.textContent = n; ul.appendChild(li) })
+    if (!ul.children.length) ul.innerHTML = '<li>Poprawki i usprawnienia.</li>'
+  }).catch(() => {
+    document.getElementById('chList').innerHTML = '<li>Listę zmian znajdziesz w <a href="' + RELEASES + '" style="color:#cba6f7">wydaniach na GitHubie</a>.</li>'
+  })
+</script>
+</body>
+</html>
