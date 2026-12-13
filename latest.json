@@ -1,8 +1,31 @@
 {
-  "version": "0.2.0",
-  "date": "2026-12-13",
-  "notes": ["Pierwsze wydanie na GitHubie — ten plik nadpisze skrypt PUBLISH-RELEASE.bat"],
-  "url": "https://github.com/VasstOFC/malvo-app/releases/download/v0.2.0/MalvoApp-Setup-0.2.0.exe",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "size": 0
+    "version":  "0.2.0",
+    "date":  "2026-12-13",
+    "notes":  [
+                  "Górny pasek nawigacji, a strony zajmują teraz całe okno",
+                  "Znajomi i czat w rozwijanym panelu w prawym górnym rogu",
+                  "Zakładka Wersje z pełnoekranowymi grafikami każdej aktualizacji",
+                  "Dodawanie instancji: tworzenie od podstaw (Vanilla, Fabric, Quilt), import pliku .mrpack i gotowe paczki z Modrinth",
+                  "Wyszukiwarka modów pozwala wybrać instancję, do której instalujesz",
+                  "Rozbudowane ustawienia: kolory akcentu, tryb OLED, skala interfejsu, zarządzanie Javą i miejscem na dysku",
+                  "Własne menu pod prawym przyciskiem myszy zamiast menu przeglądarki",
+                  "Konta offline z własnym skinem ustawianym w Garderobie",
+                  "Nowy instalator z trzema trybami: instalacja, naprawa i deinstalacja",
+                  "Automatyczne aktualizacje launchera jednym kliknięciem",
+                  "Ikony instancji: losowo generowane bloki albo własny obraz",
+                  "Malvo 1.21.11 (Mounts of Mayhem) na Fabric",
+                  "Malvo 1.20.1 (Trails \u0026 Tales) na Fabric",
+                  "Malvo 1.8.9 na Legacy Fabric — idealna do PvP",
+                  "Launcher sam pobiera właściwą Javę (8, 17 lub 21) przy pierwszym uruchomieniu",
+                  "Nakładka Malvo dla tych wersji pojawi się w kolejnych aktualizacjach",
+                  "Pierwsza instalacja jest dużo szybsza — pliki gry pobierają się równolegle",
+                  "Gra startuje bez czarnego okna konsoli",
+                  "Komenda po zamknięciu gry wreszcie się wykonuje",
+                  "Mody wrzucone ręcznie do folderu mods są widoczne w instancji",
+                  "Naprawione przycinanie dołu okna przy powiększonej skali interfejsu",
+                  "Prawdziwe zrzuty ekranu w Galerii i podgląd skina 3D w Garderobie"
+              ],
+    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.2.0/MalvoApp-Setup-0.2.0.exe",
+    "sha256":  "d83757a46c677b28d9ec94bb868ca492c5df673d2e3b774e1d9ad2f655adecf5",
+    "size":  128975330
 }
