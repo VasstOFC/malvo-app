@@ -95,6 +95,8 @@
     .nav nav a:not(.dl) { display: none; }
   }
   @media (prefers-reduced-motion: reduce) { .hero-bg, .fox { animation: none; } }
+  #news { display: flex; flex-direction: column; gap: 18px; margin-top: 30px; }
+  #news .changes { margin-top: 0; }
 </style>
 </head>
 <body>
@@ -139,19 +141,21 @@
         <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div><h3>Mody z Modrinth</h3><p>Wyszukiwarka modów, shaderów i paczek zasobów z instalacją zależności jednym kliknięciem.</p></div>
         <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M16 3l5 3-2 4-2-1v12H7V9L5 10 3 6l5-3a4 4 0 008 0z"/></svg></div><h3>Garderoba 3D</h3><p>Podgląd skina w 3D, biblioteka skinów, peleryny i import skina po nicku gracza.</p></div>
         <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div><h3>Automatyczne aktualizacje</h3><p>Launcher sam sprawdza nowe wersje i aktualizuje się jednym kliknięciem, z kontrolą sumy pliku.</p></div>
-        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div><h3>Java bez kombinowania</h3><p>Właściwa Java (8, 17, 21) pobiera się automatycznie dla każdej wersji gry.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div><h3>Java bez kombinowania</h3><p>Właściwa Java (8, 17, 21, 25) pobiera się automatycznie dla każdej wersji gry.</p></div>
       </div>
       <div class="versions">
-        <span>26.3 <em>Fabric</em></span><span>1.21.11 <em>Fabric</em></span><span>1.20.1 <em>Fabric</em></span><span>1.8.9 <em>Legacy Fabric</em></span>
+        <span>26.3 <em>Fabric</em></span><span>1.21.11 <em>Fabric</em></span><span>1.20.1 <em>Fabric</em></span><span>1.8.9 <em>Ornithe</em></span>
       </div>
     </section>
 
     <section class="block" id="zmiany">
       <div class="eyebrow">Co nowego</div>
-      <h2 id="chTitle">Ostatnia aktualizacja</h2>
-      <div class="changes">
-        <header><b id="chVer">Malvo App</b><span id="chDate"></span></header>
-        <ul id="chList"><li>Wczytywanie listy zmian…</li></ul>
+      <h2 id="chTitle">Aktualności Malvo App</h2>
+      <div id="news">
+        <div class="changes">
+          <header><b id="chVer">Malvo App</b><span id="chDate"></span></header>
+          <ul id="chList"><li>Wczytywanie listy zmian…</li></ul>
+        </div>
       </div>
     </section>
 
@@ -192,6 +196,21 @@
   }).catch(() => {
     document.getElementById('chList').innerHTML = '<li>Listę zmian znajdziesz w <a href="' + RELEASES + '" style="color:#cba6f7">wydaniach na GitHubie</a>.</li>'
   })
+  // News: the launcher's changelog (newest first), replaces the single release list when available
+  fetch('news.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject()).then(list => {
+    if (!Array.isArray(list) || !list.length) return
+    const box = document.getElementById('news'); box.innerHTML = ''
+    list.slice(0, 4).forEach(e => {
+      const card = document.createElement('div'); card.className = 'changes'
+      const head = document.createElement('header')
+      const b = document.createElement('b'); b.textContent = e.title
+      const meta = document.createElement('span'); meta.textContent = [e.tag, 'v' + e.version, e.date ? fmtDate(e.date) : ''].filter(Boolean).join(' · ')
+      head.append(b, meta); card.appendChild(head)
+      const ul = document.createElement('ul')
+      ;(e.items || []).forEach(t => { const li = document.createElement('li'); li.textContent = t; ul.appendChild(li) })
+      card.appendChild(ul); box.appendChild(card)
+    })
+  }).catch(() => {})
 </script>
 </body>
 </html>

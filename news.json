@@ -1,0 +1,108 @@
+[
+  {
+    "version": "0.3.0",
+    "date": "2026-12-14",
+    "title": "Konto Malvo, znajomi i party",
+    "tag": "Nowa wersja",
+    "items": [
+      "Konto Malvo: zakładasz je hasłem dla swojego profilu Minecraft, także offline",
+      "Znajomi wspólni dla launchera i gry: zaproszenia, akceptowanie, usuwanie i blokowanie",
+      "Status znajomych: w launcherze albo w grze",
+      "Party: zapraszanie znajomych, dołączanie, przekazywanie lidera i wspólne wejście na serwer z nakładki w grze",
+      "Wszystko działa na własnym serwerze Malvo, bez kont zewnętrznych",
+      "Aktualizacja paczki tylko pobiera nową wersję i nie uruchamia gry sama",
+      "Biblioteka pokazuje dostępne aktualizacje paczek i pozwala je pobrać jednym kliknięciem",
+      "Odłączanie instancji od paczki: zachowuje mody i światy, a potem można dodawać własne mody",
+      "Instancji połączonych z paczką nie da się zmieniać przez dodawanie modów, żeby aktualizacje działały poprawnie",
+      "Przycisk Odinstaluj przy każdym modzie w instancji",
+      "Polskie nazwy aktualizacji Minecrafta w zakładce Wersje"
+    ]
+  },
+  {
+    "version": "0.3.0",
+    "date": "2026-12-14",
+    "title": "Malvo Pack 1.1.0 dla wszystkich wersji",
+    "tag": "Paczka",
+    "items": [
+      "Jedna wersja paczki dla 26.3, 1.21.11, 1.20.1 i 1.8.9",
+      "Nakładka Malvo w wersjach 1.21.11 i 1.8.9",
+      "1.8.9 działa teraz na Ornithe i Javie 25, jak w OneClient",
+      "Nakładka i jej ustawienia po polsku: ponad 3000 przetłumaczonych tekstów",
+      "Gra uruchamia się od razu w języku polskim",
+      "Znajomi i party w grze połączone z kontem Malvo",
+      "Usunięta zakładka kosmetyków z ustawień nakładki"
+    ]
+  },
+  {
+    "version": "0.2.1",
+    "date": "2026-12-13",
+    "title": "Malvo Pack 1.0.6 — nakładka w ciemnych barwach Malvo",
+    "tag": "Paczka",
+    "items": [
+      "Nowy, stały motyw Malvo Dark w grze: te same ciemne kolory i fioletowy akcent co w launcherze",
+      "Usunięta zmiana motywów — nakładka zawsze wygląda jak Malvo",
+      "Pierwsza konfiguracja bez kroku wyboru wyglądu",
+      "Stopka menu: MALVO zamiast OneClient, Malvo Menu zamiast PolyPlus",
+      "Lis Malvo we wszystkich logotypach w grze"
+    ]
+  },
+  {
+    "version": "0.2.0",
+    "date": "2026-12-13",
+    "title": "Nowy wygląd i własne instancje",
+    "tag": "Nowa wersja",
+    "items": [
+      "Górny pasek nawigacji, a strony zajmują teraz całe okno",
+      "Znajomi i czat w rozwijanym panelu w prawym górnym rogu",
+      "Zakładka Wersje z pełnoekranowymi grafikami każdej aktualizacji",
+      "Dodawanie instancji: tworzenie od podstaw (Vanilla, Fabric, Quilt), import pliku .mrpack i gotowe paczki z Modrinth",
+      "Wyszukiwarka modów pozwala wybrać instancję, do której instalujesz",
+      "Rozbudowane ustawienia: kolory akcentu, tryb OLED, skala interfejsu, zarządzanie Javą i miejscem na dysku",
+      "Własne menu pod prawym przyciskiem myszy zamiast menu przeglądarki",
+      "Konta offline z własnym skinem ustawianym w Garderobie",
+      "Nowy instalator z trzema trybami: instalacja, naprawa i deinstalacja",
+      "Automatyczne aktualizacje launchera jednym kliknięciem",
+      "Ikony instancji: losowo generowane bloki albo własny obraz"
+    ]
+  },
+  {
+    "version": "0.2.0",
+    "date": "2026-12-13",
+    "title": "Nowe wersje Minecraft",
+    "tag": "Paczka",
+    "items": [
+      "Malvo 1.21.11 (Wierzchowce chaosu) na Fabric",
+      "Malvo 1.20.1 (Ścieżki i opowieści) na Fabric",
+      "Malvo 1.8.9 — idealna do PvP",
+      "Launcher sam pobiera właściwą Javę (8, 17 lub 21) przy pierwszym uruchomieniu",
+      "Nakładka Malvo dla tych wersji pojawi się w kolejnych aktualizacjach"
+    ]
+  },
+  {
+    "version": "0.2.0",
+    "date": "2026-12-13",
+    "title": "Poprawki i usprawnienia",
+    "tag": "Poprawki",
+    "items": [
+      "Pierwsza instalacja jest dużo szybsza — pliki gry pobierają się równolegle",
+      "Gra startuje bez czarnego okna konsoli",
+      "Komenda po zamknięciu gry wreszcie się wykonuje",
+      "Mody wrzucone ręcznie do folderu mods są widoczne w instancji",
+      "Naprawione przycinanie dołu okna przy powiększonej skali interfejsu",
+      "Prawdziwe zrzuty ekranu w Galerii i podgląd skina 3D w Garderobie"
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "date": "2026-12-12",
+    "title": "Pierwsza wersja Malvo App",
+    "tag": "Nowa wersja",
+    "items": [
+      "Malvo Pack 1.0.0 (Minecraft 26.3, Fabric) do instalacji jednym kliknięciem",
+      "Logowanie kontem Microsoft",
+      "Przeglądarka modów, shaderów i paczek zasobów z Modrinth",
+      "Nowy wygląd: ciemny motyw z fioletowym akcentem",
+      "Licznik czasu gry i ostatnio granych wersji"
+    ]
+  }
+]
