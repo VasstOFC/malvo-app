@@ -1,32 +1,16 @@
 {
-    "version":  "0.3.0",
+    "version":  "0.3.1",
     "date":  "2026-12-15",
     "notes":  [
-                  "Konto Malvo: zakładasz je hasłem dla swojego profilu Minecraft, także offline",
-                  "Znajomi wspólni dla launchera i gry: zaproszenia, akceptowanie, usuwanie i blokowanie",
-                  "Status znajomych: w launcherze albo w grze",
-                  "Party: zapraszanie znajomych, dołączanie, przekazywanie lidera i wspólne wejście na serwer z nakładki w grze",
-                  "Czat w launcherze: wiadomości prywatne, grupy i czat party, te same co w nakładce w grze",
-                  "Wszystko działa na własnym serwerze Malvo, bez kont zewnętrznych",
-                  "Aktualizacja paczki tylko pobiera nową wersję i nie uruchamia gry sama",
-                  "Biblioteka pokazuje dostępne aktualizacje paczek i pozwala je pobrać jednym kliknięciem",
-                  "Odłączanie instancji od paczki: zachowuje mody i światy, a potem można dodawać własne mody",
-                  "Instancji połączonych z paczką nie da się zmieniać przez dodawanie modów, żeby aktualizacje działały poprawnie",
-                  "Przycisk Odinstaluj przy każdym modzie w instancji",
-                  "Polskie nazwy aktualizacji Minecrafta w zakładce Wersje",
-                  "Powiadomienia pod dzwonkiem: zaproszenia do znajomych i party, nowe wiadomości, aktualizacje paczek i launchera",
-                  "Dźwięki: cichy klik przy przyciskach i sygnał powiadomień, z głośnością w Ustawieniach → Wygląd",
-                  "Status na Discordzie: znajomi widzą, czy jesteś w launcherze, czy grasz, z licznikiem czasu gry (można wyłączyć w Ustawieniach)",
-                  "Aktualizacje launchera: możesz włączyć instalowanie nowych wersji bez pytania (Ustawienia → Aktualizacje)",
-                  "Jedna wersja paczki dla 26.3, 1.21.11, 1.20.1 i 1.8.9",
-                  "Nakładka Malvo w wersjach 1.21.11 i 1.8.9",
-                  "1.8.9 działa teraz na Ornithe i Javie 25, jak w OneClient",
-                  "Nakładka i jej ustawienia po polsku: ponad 3000 przetłumaczonych tekstów",
-                  "Gra uruchamia się od razu w języku polskim",
-                  "Znajomi i party w grze połączone z kontem Malvo",
-                  "Usunięta zakładka kosmetyków z ustawień nakładki"
+                  "Motyw zimowy: padający śnieg, szron i sople (grudzień–luty, można wyłączyć w Ustawieniach → Wygląd)",
+                  "Nowy kolor akcentu „Mroźny”",
+                  "Launcher pokazuje, która instancja jest uruchomiona („W grze”), i nie pozwala włączyć jej drugi raz",
+                  "Powiadomienie, gdy Minecraft zamknie się z błędem, i kod wyjścia w logu gry",
+                  "Aktualizacja paczki usuwa stare wersje modów zamiast zostawiać duplikaty",
+                  "Poprawka nagłych crashy w menu głównym (ustawienie OpenGL w Sodium)",
+                  "Odstęp między wyszukiwarką a przyciskiem „Dodaj instancję” w Bibliotece"
               ],
-    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.3.0/MalvoApp-Setup-0.3.0.exe",
-    "sha256":  "9bf96dd6e08f6dbda825062bf31acac9bf2bd138b6199e85dc8042e993ec7530",
-    "size":  379668604
+    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.3.1/MalvoApp-Setup-0.3.1.exe",
+    "sha256":  "a222245e453a79638db3bb09c9167c9083fc9ef2270c30b2c0ad0211b316e588",
+    "size":  379674620
 }

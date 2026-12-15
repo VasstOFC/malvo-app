@@ -1,5 +1,20 @@
 [
     {
+        "version":  "0.3.1",
+        "date":  "2026-12-15",
+        "title":  "Zimowy motyw i status gry",
+        "tag":  "Poprawki",
+        "items":  [
+                      "Motyw zimowy: padający śnieg, szron i sople (grudzień–luty, można wyłączyć w Ustawieniach → Wygląd)",
+                      "Nowy kolor akcentu „Mroźny”",
+                      "Launcher pokazuje, która instancja jest uruchomiona („W grze”), i nie pozwala włączyć jej drugi raz",
+                      "Powiadomienie, gdy Minecraft zamknie się z błędem, i kod wyjścia w logu gry",
+                      "Aktualizacja paczki usuwa stare wersje modów zamiast zostawiać duplikaty",
+                      "Poprawka nagłych crashy w menu głównym (ustawienie OpenGL w Sodium)",
+                      "Odstęp między wyszukiwarką a przyciskiem „Dodaj instancję” w Bibliotece"
+                  ]
+    },
+    {
         "version":  "0.3.0",
         "date":  "2026-12-14",
         "title":  "Konto Malvo, znajomi i party",
