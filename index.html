@@ -10,6 +10,12 @@
 <meta property="og:image" content="assets/og.jpg" />
 <meta name="theme-color" content="#0a0a0d" />
 <link rel="icon" href="assets/logo.png" />
+<script>
+  (function () {
+    var q = /[?&]winter=([01])/.exec(location.search), m = new Date().getMonth();
+    if (q ? q[1] === '1' : (m === 11 || m <= 1)) document.documentElement.classList.add('winter');
+  })();
+</script>
 <style>
   :root {
     --bg: #0a0a0d; --panel: #111116; --line: rgba(255,255,255,.08);
@@ -96,6 +102,53 @@
   }
   @media (prefers-reduced-motion: reduce) { .hero-bg, .fox { animation: none; } }
   #news { display: flex; flex-direction: column; gap: 18px; margin-top: 30px; }
+
+  /* ═══ Zima (grudzień–luty) ═══ */
+  .drift, #snow { display: none; }
+  html.winter {
+    --accent: #a8dcff; --accent-hi: #8fd0ff; --accent-lo: #3d84df; --frost: #eef7ff;
+    --bg: #080b12; --panel: #0f141d; --line: rgba(180,215,255,.10);
+  }
+  html.winter #snow { display: block; position: fixed; inset: 0; width: 100%; height: 100%; z-index: 9; pointer-events: none; }
+  /* icicles under the top bar */
+  html.winter .nav { background: rgba(8,11,18,.6); border-bottom-color: rgba(200,230,255,.10); }
+  html.winter .nav::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 16px; pointer-events: none; opacity: .5;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='16'%3E%3Cg fill='%23dff0ff'%3E%3Cpath d='M0 0h260v1.4H0z'/%3E%3Cpath d='M14 1.3c1 0 2.4 0 3 0L15.6 10.5z'/%3E%3Cpath d='M41 1.3h4L43 15z'/%3E%3Cpath d='M58 1.3h2.4L59.2 6z'/%3E%3Cpath d='M97 1.3h3.6L98.8 12z'/%3E%3Cpath d='M120 1.3h2L121 5z'/%3E%3Cpath d='M151 1.3h4.2L153 14z'/%3E%3Cpath d='M176 1.3h2.4L177.2 7.5z'/%3E%3Cpath d='M209 1.3h3.4L210.7 11z'/%3E%3Cpath d='M238 1.3h2.2L239.1 5.5z'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0 / 260px 16px; }
+  /* colder photo + a slow aurora over the sky */
+  html.winter .hero-bg { filter: saturate(.75) hue-rotate(-14deg) brightness(.55); }
+  html.winter .hero::before { content: ""; position: absolute; inset: 0 0 35% 0; z-index: 0; pointer-events: none; mix-blend-mode: screen; opacity: .55;
+    background: radial-gradient(ellipse 55% 45% at 30% 10%, rgba(90,220,200,.22), transparent 70%),
+                radial-gradient(ellipse 50% 40% at 75% 0%, rgba(110,160,255,.22), transparent 70%);
+    animation: aurora 18s ease-in-out infinite alternate; }
+  @keyframes aurora { from { transform: translateX(-3%) scaleY(1) } to { transform: translateX(3%) scaleY(1.15) } }
+  html.winter .hero::after { background:
+      radial-gradient(ellipse 80% 70% at 30% 45%, rgba(8,11,18,.2), rgba(8,11,18,.82) 70%),
+      linear-gradient(180deg, rgba(8,11,18,.3) 0%, rgba(8,11,18,0) 30%, rgba(8,11,18,.85) 88%, var(--bg) 100%); }
+  /* snowdrift along the bottom of the hero */
+  html.winter .drift { display: block; position: absolute; left: 0; right: 0; bottom: -1px; height: 90px; z-index: 1; pointer-events: none; }
+  html.winter .drift svg { width: 100%; height: 100%; display: block; }
+  /* frosty accents */
+  html.winter .tag { background: rgba(168,220,255,.10); border-color: rgba(168,220,255,.32); }
+  html.winter .tag i { width: auto; height: auto; background: none; box-shadow: none; font-style: normal; color: var(--frost); text-shadow: 0 0 10px #8fd0ff; line-height: 1; }
+  html.winter .tag i::before { content: "\2744\FE0E"; }
+  html.winter h1 span { background-image: linear-gradient(90deg, #f2f9ff, #a8dcff 55%, #5d9dff); }
+  html.winter .btn-main { background: linear-gradient(180deg, #7cc4ff, #2f6fd0); box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 10px 34px rgba(60,140,230,.38); }
+  html.winter .btn-main:hover { box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 14px 40px rgba(60,140,230,.5); }
+  html.winter .btn-ghost:hover { border-color: rgba(168,220,255,.5); }
+  html.winter .card:hover { border-color: rgba(168,220,255,.38); }
+  html.winter .card .ico { background: rgba(168,220,255,.10); }
+  html.winter .steps div::before { background: rgba(120,190,255,.14); color: #bfe4ff; }
+  html.winter .changes { border-left-color: #5d9dff; }
+  html.winter .fox { filter: drop-shadow(0 30px 50px rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(150,210,255,.18)); }
+  /* snow caps on cards and the download button */
+  html.winter :is(.card, .steps div, .changes, .btn-main) { position: relative; }
+  html.winter :is(.card, .steps div, .changes, .btn-main)::after {
+    content: ""; position: absolute; left: 10px; right: 10px; top: -8px; height: 15px; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 18' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23cfe2f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M0 13 C2 8 9 6 16 8 C22 3 36 2 44 7 C52 4 60 5 66 9 C76 3 92 2 102 8 C110 6 118 6 124 9 C134 4 150 3 160 8 C170 5 178 6 184 9 C196 2 214 2 224 8 C232 5 242 5 248 9 C258 4 274 3 284 8 C292 7 298 9 300 13 V14 C296 14 292 15 290 17 C288 15 284 14 272 14 L196 14 C192 14 190 16 189 18 C188 16 186 14 182 14 L88 14 C84 14 82 15.5 81 17 C80 15.5 78 14 74 14 L0 14 Z'/%3E%3Cpath fill='none' stroke='%23ffffff' stroke-opacity='.9' stroke-width='1' d='M6 9 C10 6 14 7 16 8 M30 4 C36 3 40 4 44 7 M84 4 C92 3 98 5 102 8 M140 4 C148 3 154 5 160 8 M200 3 C210 2 218 4 224 8 M262 4 C270 3 278 5 284 8'/%3E%3C/svg%3E") no-repeat 0 0 / 100% 100%;
+    filter: drop-shadow(0 2px 2px rgba(0,0,0,.35));
+  }
+  html.winter .btn-main::after { left: 14px; right: 14px; top: -7px; height: 12px; }
+  @media (prefers-reduced-motion: reduce) { html.winter #snow { display: none; } html.winter .hero::before { animation: none; } }
   #news .changes { margin-top: 0; }
 </style>
 </head>
@@ -128,6 +181,13 @@
           <p class="meta">Windows 10 i 11 (64-bit) · <b>bez uprawnień administratora</b><span id="dlDate"></span></p>
         </div>
         <img class="fox" src="assets/logo.png" alt="Lis Malvo" />
+      </div>
+      <div class="drift" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0 52 C120 30 220 40 330 50 S560 70 690 46 S930 20 1060 40 S1300 66 1440 38 V90 H0Z" fill="rgba(200,228,255,.07)"/>
+          <path d="M0 66 C160 50 260 58 380 64 S620 80 760 62 S1010 42 1140 56 S1340 74 1440 58 V90 H0Z" fill="var(--bg)"/>
+          <path d="M0 66 C160 50 260 58 380 64 S620 80 760 62 S1010 42 1140 56 S1340 74 1440 58" fill="none" stroke="rgba(230,244,255,.35)" stroke-width="1.5"/>
+        </svg>
       </div>
     </div>
 
@@ -177,7 +237,35 @@
     </div>
   </footer>
 
+<canvas id="snow" aria-hidden="true"></canvas>
 <script>
+  // Snowfall (winter only, not with reduced motion; pauses in a hidden tab)
+  (function () {
+    var root = document.documentElement, cv = document.getElementById('snow');
+    if (!root.classList.contains('winter') || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var g = cv.getContext('2d'), w = 0, h = 0, dpr = 1, fl = [], last = 0, raf = 0;
+    function flake(any) { var z = Math.random(); return { x: Math.random() * w, y: any ? Math.random() * h : -8, r: .7 + z * 2.4, vy: 14 + z * 42, ph: Math.random() * 6.3, f: .5 + Math.random(), a: .25 + z * .6 }; }
+    function size() {
+      dpr = Math.min(devicePixelRatio || 1, 2); w = innerWidth; h = innerHeight;
+      cv.width = w * dpr; cv.height = h * dpr;
+      var n = Math.min(w < 700 ? 45 : 130, Math.round(w * h / 11000));
+      while (fl.length < n) fl.push(flake(true)); fl.length = n;
+    }
+    function tick(t) {
+      raf = requestAnimationFrame(tick);
+      var dt = Math.min(.05, (t - (last || t)) / 1000); last = t;
+      g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+      for (var i = 0; i < fl.length; i++) {
+        var p = fl[i]; p.ph += dt * p.f; p.y += p.vy * dt; p.x += (Math.sin(p.ph) * 14 + 8) * dt * (p.r / 2);
+        if (p.y > h + 8) { fl[i] = flake(false); continue; }
+        if (p.x > w + 8) p.x = -8;
+        g.globalAlpha = p.a; g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.283); g.fillStyle = '#fff'; g.fill();
+      }
+    }
+    size(); addEventListener('resize', size);
+    document.addEventListener('visibilitychange', function () { cancelAnimationFrame(raf); last = 0; if (!document.hidden) raf = requestAnimationFrame(tick); });
+    raf = requestAnimationFrame(tick);
+  })();
   document.getElementById('year').textContent = new Date().getFullYear()
   const RELEASES = 'https://github.com/VasstOFC/malvo-app/releases/latest'
   document.querySelectorAll('[data-dl]').forEach(a => a.href = RELEASES)
