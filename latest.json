@@ -1,10 +1,25 @@
 {
-    "version":  "0.3.2",
+    "version":  "0.4.0",
     "date":  "2026-12-20",
     "notes":  [
-                  "Poprawki i usprawnienia"
+                  "Nowa strona Start: ostatnio grane instancje, znajomi w sieci, Twoje party i wiadomości Minecrafta w kartach",
+                  "Przebudowana Biblioteka: filtry, sortowanie, nowe karty instancji i potwierdzenie usuwania",
+                  "Przyciski „Graj” są zsynchronizowane w całym launcherze, a pasek postępu nie przekracza już 100%",
+                  "Paczki zaimportowane z Modrinth nie są już oznaczane jako paczki Malvo",
+                  "Przed uruchomieniem paczki z Modrinth launcher pyta o aktualizację: pobierz, pomiń tę wersję albo nie powiadamiaj",
+                  "Ustawienie sprawdzania aktualizacji dla każdej paczki i oznaczenie dostępnej aktualizacji",
+                  "Aktualizacje modów w instancji: pojedynczo albo wszystkie naraz, także dla modów dodanych ręcznie",
+                  "Zaznaczanie wielu modów: włączanie, wyłączanie, aktualizowanie i usuwanie naraz",
+                  "Widok zwarty listy modów, sortowanie i osobna grupa bibliotek",
+                  "Gdy awatar się nie wczyta, pokazuje się kolorowa litera nicku",
+                  "Rozmowa głosowa w party działa przez serwer Malvo, bez EOS",
+                  "Shadery: Complementary Reimagined, BSL i MakeUp Ultra Fast (Iris + Sodium)",
+                  "Mody wydajności: Lithium, FerriteCore, EntityCulling, ImmediatelyFast i Dynamic FPS",
+                  "Mod Menu i AppleSkin",
+                  "Paczka znowu zawiera ustawienia modów i gry",
+                  "Poprawione tłumaczenia nakładki, m.in. legenda „Wolne” w ustawieniach klawiszy"
               ],
-    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.3.2/MalvoApp-Setup-0.3.2.exe",
-    "sha256":  "7b522bea4fb827a80492750632aace35bbaaf839275931ce5cd1b51ee70b393a",
-    "size":  379752973
+    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.4.0/MalvoApp-Setup-0.4.0.exe",
+    "sha256":  "a492e42ea9328212e5831842ad4a1e2997879b4c7f678893f98d69dcc9c822f8",
+    "size":  379825356
 }

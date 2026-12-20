@@ -1,5 +1,37 @@
 [
     {
+        "version":  "0.4.0",
+        "date":  "2026-12-20",
+        "title":  "Nowy Start, Biblioteka i aktualizacje modów",
+        "tag":  "Nowa wersja",
+        "items":  [
+                      "Nowa strona Start: ostatnio grane instancje, znajomi w sieci, Twoje party i wiadomości Minecrafta w kartach",
+                      "Przebudowana Biblioteka: filtry, sortowanie, nowe karty instancji i potwierdzenie usuwania",
+                      "Przyciski „Graj” są zsynchronizowane w całym launcherze, a pasek postępu nie przekracza już 100%",
+                      "Paczki zaimportowane z Modrinth nie są już oznaczane jako paczki Malvo",
+                      "Przed uruchomieniem paczki z Modrinth launcher pyta o aktualizację: pobierz, pomiń tę wersję albo nie powiadamiaj",
+                      "Ustawienie sprawdzania aktualizacji dla każdej paczki i oznaczenie dostępnej aktualizacji",
+                      "Aktualizacje modów w instancji: pojedynczo albo wszystkie naraz, także dla modów dodanych ręcznie",
+                      "Zaznaczanie wielu modów: włączanie, wyłączanie, aktualizowanie i usuwanie naraz",
+                      "Widok zwarty listy modów, sortowanie i osobna grupa bibliotek",
+                      "Gdy awatar się nie wczyta, pokazuje się kolorowa litera nicku"
+                  ]
+    },
+    {
+        "version":  "0.4.0",
+        "date":  "2026-12-20",
+        "title":  "Malvo Pack 1.2.1",
+        "tag":  "Paczka",
+        "items":  [
+                      "Rozmowa głosowa w party działa przez serwer Malvo, bez EOS",
+                      "Shadery: Complementary Reimagined, BSL i MakeUp Ultra Fast (Iris + Sodium)",
+                      "Mody wydajności: Lithium, FerriteCore, EntityCulling, ImmediatelyFast i Dynamic FPS",
+                      "Mod Menu i AppleSkin",
+                      "Paczka znowu zawiera ustawienia modów i gry",
+                      "Poprawione tłumaczenia nakładki, m.in. legenda „Wolne” w ustawieniach klawiszy"
+                  ]
+    },
+    {
         "version":  "0.3.1",
         "date":  "2026-12-15",
         "title":  "Zimowy motyw i status gry",
