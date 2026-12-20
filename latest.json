@@ -1,16 +1,10 @@
 {
-    "version":  "0.3.1",
-    "date":  "2026-12-15",
+    "version":  "0.3.2",
+    "date":  "2026-12-20",
     "notes":  [
-                  "Motyw zimowy: padający śnieg, szron i sople (grudzień–luty, można wyłączyć w Ustawieniach → Wygląd)",
-                  "Nowy kolor akcentu „Mroźny”",
-                  "Launcher pokazuje, która instancja jest uruchomiona („W grze”), i nie pozwala włączyć jej drugi raz",
-                  "Powiadomienie, gdy Minecraft zamknie się z błędem, i kod wyjścia w logu gry",
-                  "Aktualizacja paczki usuwa stare wersje modów zamiast zostawiać duplikaty",
-                  "Poprawka nagłych crashy w menu głównym (ustawienie OpenGL w Sodium)",
-                  "Odstęp między wyszukiwarką a przyciskiem „Dodaj instancję” w Bibliotece"
+                  "Poprawki i usprawnienia"
               ],
-    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.3.1/MalvoApp-Setup-0.3.1.exe",
-    "sha256":  "a222245e453a79638db3bb09c9167c9083fc9ef2270c30b2c0ad0211b316e588",
-    "size":  379674620
+    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.3.2/MalvoApp-Setup-0.3.2.exe",
+    "sha256":  "ac60c51c2282181f7fc74ad4e578936ecf21ddffedb8fb65c9c958a4db892dbd",
+    "size":  379722540
 }
