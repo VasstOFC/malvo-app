@@ -1,6 +1,6 @@
 {
     "version":  "0.4.0",
-    "date":  "2026-12-20",
+    "date":  "2026-12-21",
     "notes":  [
                   "Nowa strona Start: ostatnio grane instancje, znajomi w sieci, Twoje party i wiadomości Minecrafta w kartach",
                   "Przebudowana Biblioteka: filtry, sortowanie, nowe karty instancji i potwierdzenie usuwania",
@@ -20,6 +20,6 @@
                   "Poprawione tłumaczenia nakładki, m.in. legenda „Wolne” w ustawieniach klawiszy"
               ],
     "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.4.0/MalvoApp-Setup-0.4.0.exe",
-    "sha256":  "a492e42ea9328212e5831842ad4a1e2997879b4c7f678893f98d69dcc9c822f8",
-    "size":  379825356
+    "sha256":  "e76b8ad1fad98cd2889922dfef56e15e63f9803c6208183ebf7186dbcfa7d388",
+    "size":  392192410
 }
