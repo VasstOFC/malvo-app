@@ -1,25 +1,18 @@
 {
-    "version":  "0.4.0",
-    "date":  "2026-12-21",
+    "version":  "0.4.1",
+    "date":  "2026-12-22",
     "notes":  [
-                  "Nowa strona Start: ostatnio grane instancje, znajomi w sieci, Twoje party i wiadomości Minecrafta w kartach",
-                  "Przebudowana Biblioteka: filtry, sortowanie, nowe karty instancji i potwierdzenie usuwania",
-                  "Przyciski „Graj” są zsynchronizowane w całym launcherze, a pasek postępu nie przekracza już 100%",
-                  "Paczki zaimportowane z Modrinth nie są już oznaczane jako paczki Malvo",
-                  "Przed uruchomieniem paczki z Modrinth launcher pyta o aktualizację: pobierz, pomiń tę wersję albo nie powiadamiaj",
-                  "Ustawienie sprawdzania aktualizacji dla każdej paczki i oznaczenie dostępnej aktualizacji",
-                  "Aktualizacje modów w instancji: pojedynczo albo wszystkie naraz, także dla modów dodanych ręcznie",
-                  "Zaznaczanie wielu modów: włączanie, wyłączanie, aktualizowanie i usuwanie naraz",
-                  "Widok zwarty listy modów, sortowanie i osobna grupa bibliotek",
-                  "Gdy awatar się nie wczyta, pokazuje się kolorowa litera nicku",
-                  "Rozmowa głosowa w party działa przez serwer Malvo, bez EOS",
-                  "Shadery: Complementary Reimagined, BSL i MakeUp Ultra Fast (Iris + Sodium)",
-                  "Mody wydajności: Lithium, FerriteCore, EntityCulling, ImmediatelyFast i Dynamic FPS",
-                  "Mod Menu i AppleSkin",
-                  "Paczka znowu zawiera ustawienia modów i gry",
-                  "Poprawione tłumaczenia nakładki, m.in. legenda „Wolne” w ustawieniach klawiszy"
+                  "Nowe pikselowe tło: dolina z ogniskiem i lisem",
+                  "Tło zmienia się z porą dnia: poranek, dzień, wieczór i noc, a zimą dolina jest pod śniegiem",
+                  "Pikselowa czcionka do wyboru w Ustawieniach → Wygląd",
+                  "Zakładka znajomych pokazuje, kiedy znajomy był ostatnio aktywny",
+                  "Paczki dla Minecrafta 26.3, 26.4.1 i 1.21.11; wersja 1.8.9 została usunięta",
+                  "Paczka 26.4 działa na Minecrafcie 26.4.1 z dopasowanymi wersjami modów",
+                  "Ponad 90 nowych modów i 19 modów Malvo, m.in. Malvo HUD, Sprint, Chatting i Crosshair",
+                  "Ustawienia modów Malvo po polsku",
+                  "Poprawione niezgodne mody, przez które gra się nie uruchamiała"
               ],
-    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.4.0/MalvoApp-Setup-0.4.0.exe",
-    "sha256":  "e76b8ad1fad98cd2889922dfef56e15e63f9803c6208183ebf7186dbcfa7d388",
-    "size":  392192410
+    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.4.1/MalvoApp-Setup-0.4.1.exe",
+    "sha256":  "87e8b6027f958ee4a88ddfc750e185295a4c138a4685bc48994476e482d75242",
+    "size":  392206951
 }

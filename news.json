@@ -1,5 +1,30 @@
 [
     {
+        "version":  "0.4.1",
+        "date":  "2026-12-22",
+        "title":  "Pikselowa dolina i pora dnia",
+        "tag":  "Nowa wersja",
+        "items":  [
+                      "Nowe pikselowe tło: dolina z ogniskiem i lisem",
+                      "Tło zmienia się z porą dnia: poranek, dzień, wieczór i noc, a zimą dolina jest pod śniegiem",
+                      "Pikselowa czcionka do wyboru w Ustawieniach → Wygląd",
+                      "Zakładka znajomych pokazuje, kiedy znajomy był ostatnio aktywny"
+                  ]
+    },
+    {
+        "version":  "0.4.1",
+        "date":  "2026-12-22",
+        "title":  "Malvo Pack 1.2.3",
+        "tag":  "Paczka",
+        "items":  [
+                      "Paczki dla Minecrafta 26.3, 26.4.1 i 1.21.11; wersja 1.8.9 została usunięta",
+                      "Paczka 26.4 działa na Minecrafcie 26.4.1 z dopasowanymi wersjami modów",
+                      "Ponad 90 nowych modów i 19 modów Malvo, m.in. Malvo HUD, Sprint, Chatting i Crosshair",
+                      "Ustawienia modów Malvo po polsku",
+                      "Poprawione niezgodne mody, przez które gra się nie uruchamiała"
+                  ]
+    },
+    {
         "version":  "0.4.0",
         "date":  "2026-12-20",
         "title":  "Nowy Start, Biblioteka i aktualizacje modów",
