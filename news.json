@@ -1,5 +1,30 @@
 [
     {
+        "version":  "1.0.0",
+        "date":  "2026-12-23",
+        "title":  "Malvo App 1.0: motywy sezonowe",
+        "tag":  "Nowa wersja",
+        "items":  [
+                      "Motywy sezonowe: zima, Wielkanoc, lato, jesień i Halloween włączają się same w swoim sezonie",
+                      "Motyw sezonowy można wyłączyć w Ustawieniach; wróci sam razem z kolejnym sezonem",
+                      "Jesienią dolina dostaje jesienne tło dla każdej pory dnia, a w Halloween latają nad nią nietoperze",
+                      "Lis siedzi na skale zamiast unosić się w powietrzu"
+                  ]
+    },
+    {
+        "version":  "1.0.0",
+        "date":  "2026-12-23",
+        "title":  "Malvo Pack 1.2.4",
+        "tag":  "Paczka",
+        "items":  [
+                      "Paczka 26.4.1 znowu się uruchamia: Debugify, Walksy Lib, Shield Status, Detail Armor Bar i wWaypoints działają na 26.4.1",
+                      "Ponad 2000 tekstów z modów w paczce po polsku, m.in. Sodium, Iris, Debugify, Dynamic FPS i czat głosowy",
+                      "Polskie opisy modów na liście modów",
+                      "Mody Malvo są podpisane jako Malvo, a nakładka nie wspomina już OneClient",
+                      "Polskie poradniki w nakładce i poprawione przyciski na ekranie powitalnym"
+                  ]
+    },
+    {
         "version":  "0.4.1",
         "date":  "2026-12-22",
         "title":  "Pikselowa dolina i pora dnia",

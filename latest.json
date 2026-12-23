@@ -1,18 +1,18 @@
 {
-    "version":  "0.4.1",
-    "date":  "2026-12-22",
+    "version":  "1.0.0",
+    "date":  "2026-12-23",
     "notes":  [
-                  "Nowe pikselowe tło: dolina z ogniskiem i lisem",
-                  "Tło zmienia się z porą dnia: poranek, dzień, wieczór i noc, a zimą dolina jest pod śniegiem",
-                  "Pikselowa czcionka do wyboru w Ustawieniach → Wygląd",
-                  "Zakładka znajomych pokazuje, kiedy znajomy był ostatnio aktywny",
-                  "Paczki dla Minecrafta 26.3, 26.4.1 i 1.21.11; wersja 1.8.9 została usunięta",
-                  "Paczka 26.4 działa na Minecrafcie 26.4.1 z dopasowanymi wersjami modów",
-                  "Ponad 90 nowych modów i 19 modów Malvo, m.in. Malvo HUD, Sprint, Chatting i Crosshair",
-                  "Ustawienia modów Malvo po polsku",
-                  "Poprawione niezgodne mody, przez które gra się nie uruchamiała"
+                  "Motywy sezonowe: zima, Wielkanoc, lato, jesień i Halloween włączają się same w swoim sezonie",
+                  "Motyw sezonowy można wyłączyć w Ustawieniach; wróci sam razem z kolejnym sezonem",
+                  "Jesienią dolina dostaje jesienne tło dla każdej pory dnia, a w Halloween latają nad nią nietoperze",
+                  "Lis siedzi na skale zamiast unosić się w powietrzu",
+                  "Paczka 26.4.1 znowu się uruchamia: Debugify, Walksy Lib, Shield Status, Detail Armor Bar i wWaypoints działają na 26.4.1",
+                  "Ponad 2000 tekstów z modów w paczce po polsku, m.in. Sodium, Iris, Debugify, Dynamic FPS i czat głosowy",
+                  "Polskie opisy modów na liście modów",
+                  "Mody Malvo są podpisane jako Malvo, a nakładka nie wspomina już OneClient",
+                  "Polskie poradniki w nakładce i poprawione przyciski na ekranie powitalnym"
               ],
-    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v0.4.1/MalvoApp-Setup-0.4.1.exe",
-    "sha256":  "87e8b6027f958ee4a88ddfc750e185295a4c138a4685bc48994476e482d75242",
-    "size":  392206951
+    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v1.0.0/MalvoApp-Setup-1.0.0.exe",
+    "sha256":  "2e8247102b7aa86151396d742df726c400303cf57a842f8562c8a2423ef48c57",
+    "size":  393214128
 }

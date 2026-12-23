@@ -16,15 +16,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet" />
 <script>
-  // Dolina zmienia się z porą roku (zimą jest pod śniegiem) i z porą dnia według zegara odwiedzającego.
-  // ?winter=0/1 i ?pora=rano/dzien/wieczor/noc wymuszają wygląd.
+  // Dolina zmienia się z porą roku (jesienią jest złota, zimą pod śniegiem) i z porą dnia według zegara odwiedzającego.
+  // ?sezon=lato/jesien/zima (albo ?winter=0/1) i ?pora=rano/dzien/wieczor/noc wymuszają wygląd.
   (function () {
     var root = document.documentElement, now = new Date(), m = now.getMonth(), h = now.getHours()
     var qw = /[?&]winter=([01])/.exec(location.search), qp = /[?&]pora=(rano|dzien|wieczor|noc)/.exec(location.search)
-    var winter = qw ? qw[1] === '1' : (m === 11 || m <= 1)
+    var qs = /[?&]sezon=(lato|jesien|zima)/.exec(location.search)
+    var season = qs ? { lato: 'summer', jesien: 'autumn', zima: 'winter' }[qs[1]]
+      : qw ? (qw[1] === '1' ? 'winter' : 'summer')
+      : m === 11 || m <= 1 ? 'winter' : m >= 8 && m <= 10 ? 'autumn' : 'summer'
+    var winter = season === 'winter'
     var time = qp ? { rano: 'morning', dzien: 'day', wieczor: 'dusk', noc: 'night' }[qp[1]]
       : h >= 5 && h < 9 ? 'morning' : h >= 9 && h < 17 ? 'day' : h >= 17 && h < 21 ? 'dusk' : 'night'
-    var season = winter ? 'winter' : 'summer', v = 'assets/scene/' + season + '-' + time
+    var v = 'assets/scene/' + season + '-' + time
     if (winter) root.classList.add('winter')
     root.classList.add('t-' + time)
     if (time === 'day') root.classList.add('daylight')
