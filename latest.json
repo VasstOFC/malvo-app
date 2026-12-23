@@ -1,18 +1,15 @@
 {
-    "version":  "1.0.0",
+    "version":  "1.1.0",
     "date":  "2026-12-23",
     "notes":  [
-                  "Motywy sezonowe: zima, Wielkanoc, lato, jesień i Halloween włączają się same w swoim sezonie",
-                  "Motyw sezonowy można wyłączyć w Ustawieniach; wróci sam razem z kolejnym sezonem",
-                  "Jesienią dolina dostaje jesienne tło dla każdej pory dnia, a w Halloween latają nad nią nietoperze",
-                  "Lis siedzi na skale zamiast unosić się w powietrzu",
-                  "Paczka 26.4.1 znowu się uruchamia: Debugify, Walksy Lib, Shield Status, Detail Armor Bar i wWaypoints działają na 26.4.1",
-                  "Ponad 2000 tekstów z modów w paczce po polsku, m.in. Sodium, Iris, Debugify, Dynamic FPS i czat głosowy",
-                  "Polskie opisy modów na liście modów",
-                  "Mody Malvo są podpisane jako Malvo, a nakładka nie wspomina już OneClient",
-                  "Polskie poradniki w nakładce i poprawione przyciski na ekranie powitalnym"
+                  "Nowe wersje paczek Malvo przychodzą bez aktualizacji launchera: launcher pobiera je przy instalacji lub aktualizacji paczki",
+                  "Paczki dla Minecrafta 1.8.9 i 1.20.1 zniknęły z listy wersji, bo nie mają jeszcze gotowych modów",
+                  "Menu pod prawym przyciskiem myszy otwiera się przy kursorze, także przy innej skali interfejsu",
+                  "Ekran wczytywania gry ma czarne tło i pomarańczowy pasek postępu",
+                  "Na ekranie powitalnym przycisk „Zgadzam się” mieści cały napis, a opis pod warunkami nie jest ucięty",
+                  "Walksy Lib i Shield Status zostają w wersjach dla 26.4, więc paczka 26.4.1 nie wysypuje się przy starcie"
               ],
-    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v1.0.0/MalvoApp-Setup-1.0.0.exe",
-    "sha256":  "2e8247102b7aa86151396d742df726c400303cf57a842f8562c8a2423ef48c57",
-    "size":  393214128
+    "url":  "https://github.com/VasstOFC/malvo-app/releases/download/v1.1.0/MalvoApp-Setup-1.1.0.exe",
+    "sha256":  "af741e3726be8789218e838661ffc53bbbdcd1190fe54acb2e96b87e5a08930d",
+    "size":  393219903
 }

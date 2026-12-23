@@ -1,5 +1,27 @@
 [
     {
+        "version":  "1.1.0",
+        "date":  "2026-12-23",
+        "title":  "Paczki prosto z GitHuba",
+        "tag":  "Nowa wersja",
+        "items":  [
+                      "Nowe wersje paczek Malvo przychodzą bez aktualizacji launchera: launcher pobiera je przy instalacji lub aktualizacji paczki",
+                      "Paczki dla Minecrafta 1.8.9 i 1.20.1 zniknęły z listy wersji, bo nie mają jeszcze gotowych modów",
+                      "Menu pod prawym przyciskiem myszy otwiera się przy kursorze, także przy innej skali interfejsu"
+                  ]
+    },
+    {
+        "version":  "1.1.0",
+        "date":  "2026-12-23",
+        "title":  "Malvo Pack 1.2.6",
+        "tag":  "Paczka",
+        "items":  [
+                      "Ekran wczytywania gry ma czarne tło i pomarańczowy pasek postępu",
+                      "Na ekranie powitalnym przycisk „Zgadzam się” mieści cały napis, a opis pod warunkami nie jest ucięty",
+                      "Walksy Lib i Shield Status zostają w wersjach dla 26.4, więc paczka 26.4.1 nie wysypuje się przy starcie"
+                  ]
+    },
+    {
         "version":  "1.0.0",
         "date":  "2026-12-23",
         "title":  "Malvo App 1.0: motywy sezonowe",
@@ -14,7 +36,7 @@
     {
         "version":  "1.0.0",
         "date":  "2026-12-23",
-        "title":  "Malvo Pack 1.2.4",
+        "title":  "Malvo Pack 1.2.5",
         "tag":  "Paczka",
         "items":  [
                       "Paczka 26.4.1 znowu się uruchamia: Debugify, Walksy Lib, Shield Status, Detail Armor Bar i wWaypoints działają na 26.4.1",
