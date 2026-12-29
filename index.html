@@ -44,12 +44,13 @@
   }
 
   *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 76px; background: var(--bg); }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; background: var(--bg); overflow-x: clip; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   body {
     margin: 0; background: var(--bg); color: var(--text);
     font-family: var(--body); font-size: 17px; line-height: 1.6;
     -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+    overflow-x: clip;
   }
   img { max-width: 100%; display: block; }
   a { color: inherit; }
@@ -116,9 +117,9 @@
     transform: translateX(-50%);
   }
   .layer { position: absolute; inset: 0; transform-origin: 50% 100%; background-size: 100% 100%; background-repeat: no-repeat; image-rendering: pixelated; will-change: transform; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
-  .scene .l-far { transform: translate(calc(var(--px, 0) * -4px), calc(var(--py, 0) * -2px)) scale(1.01); }
-  .scene .l-mid { transform: translate(calc(var(--px, 0) * -10px), calc(var(--py, 0) * -4px)) scale(1.02); }
-  .scene .l-near { transform: translate(calc(var(--px, 0) * -22px), calc(var(--py, 0) * -6px)) scale(1.04); }
+  .scene .l-far { transform: translate(calc(var(--px, 0) * -4px), calc(var(--py, 0) * -2px + var(--sy, 0) * 24px)) scale(1.01); }
+  .scene .l-mid { transform: translate(calc(var(--px, 0) * -10px), calc(var(--py, 0) * -4px + var(--sy, 0) * 48px)) scale(1.02); }
+  .scene .l-near { transform: translate(calc(var(--px, 0) * -22px), calc(var(--py, 0) * -6px + var(--sy, 0) * 72px)) scale(1.04); }
   .l-sky { background-image: var(--sky, url(assets/scene/summer-night-sky.png)); }
   .l-far { background-image: var(--far, url(assets/scene/summer-night-far.png)); }
   .l-mid { background-image: var(--mid, url(assets/scene/summer-night-mid.png)); }
@@ -264,6 +265,14 @@
   footer nav a:hover { color: var(--text); text-decoration: underline; }
   footer p { flex-basis: 100%; font-size: .84rem; max-width: 80ch; }
 
+  /* ── animacje przy przewijaniu ───────────────────────────────── */
+  .progress { position: fixed; top: 0; left: 0; z-index: 60; height: 3px; width: 0; background: linear-gradient(90deg, var(--orange-d), var(--orange) 55%, var(--ember)); pointer-events: none; }
+  .rev { transition: opacity .65s cubic-bezier(.2, .7, .2, 1), transform .65s cubic-bezier(.2, .7, .2, 1); }
+  .rev.pre { opacity: 0; }
+  .rev.pre.from-up { transform: translateY(28px); }
+  .rev.pre.from-left { transform: translateX(-44px); }
+  .rev.pre.from-right { transform: translateX(44px); }
+
   @media (max-width: 960px) {
     .row, .row:nth-of-type(even) { grid-template-columns: 1fr; gap: 24px; margin-top: 64px; }
     .row:nth-of-type(even) .copy { order: 0; }
@@ -291,6 +300,7 @@
     .layer { transition: none; transform: none !important; }
     .glow { animation: none; }
     .btn { transition: none; }
+    .rev { transition: none !important; }
   }
 </style>
 </head>
@@ -311,6 +321,8 @@
     </button>
   </div>
 </header>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <main id="top">
   <div class="hero" id="hero">
@@ -644,6 +656,68 @@
     document.addEventListener('visibilitychange', run)
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; run() }).observe(hero)
     run()
+  })()
+
+  // Pasek postępu czytania + dolina płynąca wolniej niż strona
+  ;(function () {
+    var prog = $('#progress'), heroEl = $('#hero'), sceneEl = $('#scene'), ticking = false
+    function onProg() {
+      var max = document.documentElement.scrollHeight - innerHeight
+      prog.style.width = (max > 0 ? Math.min(100, scrollY / max * 100) : 0).toFixed(2) + '%'
+      if (!reduce && sceneEl) sceneEl.style.setProperty('--sy', Math.min(1, Math.max(0, scrollY / (heroEl.offsetHeight || 1))).toFixed(3))
+    }
+    function req() { if (!ticking) { ticking = true; requestAnimationFrame(function () { ticking = false; onProg() }) } }
+    addEventListener('scroll', req, { passive: true })
+    addEventListener('resize', req)
+    onProg()
+  })()
+
+  // Elementy wysuwają się, gdy wejdą w kadr (bez JS i przy reduce motion strona jest w pełni widoczna)
+  ;(function () {
+    if (reduce || !('IntersectionObserver' in window)) return
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('pre'); io.unobserve(e.target) } })
+    }, { threshold: .12, rootMargin: '0px 0px -48px 0px' })
+    function mark(el, dir, delay) {
+      el.classList.add('rev', 'pre')
+      if (dir) el.classList.add(dir)
+      if (delay) el.style.transitionDelay = delay + 'ms'
+      io.observe(el)
+    }
+    $$('.head, .also, .peek .shot').forEach(function (el) { mark(el, 'from-up', 0) })
+    $$('.row').forEach(function (row) {
+      var even = row.matches('.row:nth-of-type(even)')
+      var copy = row.querySelector('.copy'), shot = row.querySelector('.shot')
+      if (copy) mark(copy, even ? 'from-right' : 'from-left', 0)
+      if (shot) mark(shot, even ? 'from-left' : 'from-right', 90)
+    })
+    $$('.packs .pack').forEach(function (el, i) { mark(el, 'from-up', i * 110) })
+    $$('.seasons figure').forEach(function (el, i) { mark(el, 'from-up', i * 90) })
+    $$('.steps li').forEach(function (el, i) { mark(el, 'from-left', i * 90) })
+    $$('.faq details').forEach(function (el, i) { mark(el, 'from-up', i * 60) })
+    $$('.mods li').forEach(function (el, i) { mark(el, 'from-up', Math.min(i * 30, 420)) })
+  })()
+
+  // Lekki scramble nagłówka hero: znaki „dekonstruują się" i stabilizują w ~1,2 s
+  ;(function () {
+    if (reduce) return
+    var el = document.querySelector('.hero-copy h1')
+    if (!el) return
+    var fin = el.textContent, n = fin.length
+    var pool = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789#%&@$!?<>/|'
+    var start = 0, per = 26
+    function frame(t) {
+      if (!start) start = t
+      var e = t - start, out = '', done = true
+      for (var i = 0; i < n; i++) {
+        var c = fin.charAt(i)
+        if (c === ' ' || c === ',' || c === '.') { out += c; continue }
+        if (e >= 240 + i * per) { out += c } else { done = false; out += pool.charAt((Math.random() * pool.length) | 0) }
+      }
+      el.textContent = out
+      if (done) { el.textContent = fin } else requestAnimationFrame(frame)
+    }
+    requestAnimationFrame(frame)
   })()
 </script>
 </body>
