@@ -1,0 +1,3954 @@
+[
+    {
+        "id":  "Malvo_Pack",
+        "name":  "Malvo Pack",
+        "version":  "1.2.9",
+        "minecraft":  "26.3",
+        "date":  "2026-12-29",
+        "malvo":  23,
+        "mods":  [
+                     {
+                         "title":  "[EMF] Entity Model Features",
+                         "slug":  "entity-model-features"
+                     },
+                     {
+                         "title":  "[ESF] Entity Sound Features",
+                         "slug":  "esf"
+                     },
+                     {
+                         "title":  "[ETF] Entity Texture Features",
+                         "slug":  "entitytexturefeatures"
+                     },
+                     {
+                         "title":  "3D Skin Layers",
+                         "slug":  "3dskinlayers"
+                     },
+                     {
+                         "title":  "Animatica Refabricated",
+                         "slug":  "animaticarefabricated"
+                     },
+                     {
+                         "title":  "AppleSkin",
+                         "slug":  "appleskin"
+                     },
+                     {
+                         "title":  "Architectury API",
+                         "slug":  "architectury-api"
+                     },
+                     {
+                         "title":  "Async Logger",
+                         "slug":  "asynclogger"
+                     },
+                     {
+                         "title":  "Better Night Vision",
+                         "slug":  "betternightvision"
+                     },
+                     {
+                         "title":  "Better Screens",
+                         "slug":  "better-screens"
+                     },
+                     {
+                         "title":  "Better Statistics Screen",
+                         "slug":  "better-stats"
+                     },
+                     {
+                         "title":  "Chat Block",
+                         "slug":  "chatblock"
+                     },
+                     {
+                         "title":  "Cloth Config API",
+                         "slug":  "cloth-config"
+                     },
+                     {
+                         "title":  "Collective",
+                         "slug":  "collective"
+                     },
+                     {
+                         "title":  "Concurrent Chunk Management Engine (Fabric)",
+                         "slug":  "c2me-fabric"
+                     },
+                     {
+                         "title":  "Confirm Disconnect",
+                         "slug":  "confirm-disconnect"
+                     },
+                     {
+                         "title":  "Confirm Reset Keys",
+                         "slug":  "confirmresetkeys"
+                     },
+                     {
+                         "title":  "Controlling",
+                         "slug":  "controlling"
+                     },
+                     {
+                         "title":  "Cubes Without Borders",
+                         "slug":  "cubes-without-borders"
+                     },
+                     {
+                         "title":  "Cull Fewer Leaves",
+                         "slug":  "cull-fewer-leaves"
+                     },
+                     {
+                         "title":  "Custom Block Highlight (Outline / Overlay)",
+                         "slug":  "custom-block-highlight"
+                     },
+                     {
+                         "title":  "Debugify",
+                         "slug":  "debugify"
+                     },
+                     {
+                         "title":  "Detail Armor Bar Reconstructed",
+                         "slug":  "detail-armor-bar-reconstructed"
+                     },
+                     {
+                         "title":  "Dropped Item Tweaks",
+                         "slug":  "droppeditemtweaks"
+                     },
+                     {
+                         "title":  "Dynamic FPS",
+                         "slug":  "dynamic-fps"
+                     },
+                     {
+                         "title":  "EclipseUI",
+                         "slug":  "eclipseui"
+                     },
+                     {
+                         "title":  "Effect Timer Plus",
+                         "slug":  "effecttimerplus"
+                     },
+                     {
+                         "title":  "Entity Culling",
+                         "slug":  "entityculling"
+                     },
+                     {
+                         "title":  "Fabric API",
+                         "slug":  "fabric-api"
+                     },
+                     {
+                         "title":  "Fabric Language Kotlin",
+                         "slug":  "fabric-language-kotlin"
+                     },
+                     {
+                         "title":  "Fast Server Pings",
+                         "slug":  "fastserverpings"
+                     },
+                     {
+                         "title":  "Faster Shadow Mapper [FSM]",
+                         "slug":  "faster-shadow-mapper"
+                     },
+                     {
+                         "title":  "FerriteCore",
+                         "slug":  "ferrite-core"
+                     },
+                     {
+                         "title":  "Freelook (Perspective Mod)",
+                         "slug":  "freelook-oneconfig"
+                     },
+                     {
+                         "title":  "Fzzy Config",
+                         "slug":  "fzzy-config"
+                     },
+                     {
+                         "title":  "Gnetum",
+                         "slug":  "gnetum"
+                     },
+                     {
+                         "title":  "ImmediatelyFast",
+                         "slug":  "immediatelyfast"
+                     },
+                     {
+                         "title":  "Iris Shaders",
+                         "slug":  "iris"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite",
+                         "slug":  "itemphysic-lite"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite Config",
+                         "slug":  "itemphysicliteconfig"
+                     },
+                     {
+                         "title":  "Ixeris",
+                         "slug":  "ixeris"
+                     },
+                     {
+                         "title":  "LambdaBetterGrass",
+                         "slug":  "lambdabettergrass"
+                     },
+                     {
+                         "title":  "LambDynamicLights - Dynamic Lights",
+                         "slug":  "lambdynamiclights"
+                     },
+                     {
+                         "title":  "LibJF",
+                         "slug":  "libjf"
+                     },
+                     {
+                         "title":  "Lithium",
+                         "slug":  "lithium"
+                     },
+                     {
+                         "title":  "LootBeams (Fabric)",
+                         "slug":  "lootbeams-manorrahamim"
+                     },
+                     {
+                         "title":  "MidnightLib",
+                         "slug":  "midnightlib"
+                     },
+                     {
+                         "title":  "Mod Menu",
+                         "slug":  "modmenu"
+                     },
+                     {
+                         "title":  "ModernFix-mVUS",
+                         "slug":  "modernfix-mvus"
+                     },
+                     {
+                         "title":  "Mount Opacity",
+                         "slug":  "mountopacity"
+                     },
+                     {
+                         "title":  "Mouse Wheelie",
+                         "slug":  "mouse-wheelie"
+                     },
+                     {
+                         "title":  "NBT Autocomplete",
+                         "slug":  "nbt-autocomplete"
+                     },
+                     {
+                         "title":  "No Chat Restrictions",
+                         "slug":  "no-chat-restrictions"
+                     },
+                     {
+                         "title":  "Not Enough Crashes",
+                         "slug":  "notenoughcrashes"
+                     },
+                     {
+                         "title":  "Numerical Enchantments",
+                         "slug":  "numerical-enchantments"
+                     },
+                     {
+                         "title":  "Optimized Block Entities [OBE]",
+                         "slug":  "obe"
+                     },
+                     {
+                         "title":  "Overlay Tweaks",
+                         "slug":  "overlaytweaks"
+                     },
+                     {
+                         "title":  "Packed Packs",
+                         "slug":  "packed-packs"
+                     },
+                     {
+                         "title":  "Particle Core",
+                         "slug":  "particle-core"
+                     },
+                     {
+                         "title":  "quick pack",
+                         "slug":  "quick-pack"
+                     },
+                     {
+                         "title":  "Remember My Txt",
+                         "slug":  "remember-my-txt"
+                     },
+                     {
+                         "title":  "Render Tweaks",
+                         "slug":  "rendertweaks"
+                     },
+                     {
+                         "title":  "Resourceful Config",
+                         "slug":  "resourceful-config"
+                     },
+                     {
+                         "title":  "Respackopts",
+                         "slug":  "respackopts"
+                     },
+                     {
+                         "title":  "ScalableLux",
+                         "slug":  "scalablelux"
+                     },
+                     {
+                         "title":  "Sciophobia",
+                         "slug":  "sciophobia"
+                     },
+                     {
+                         "title":  "Scroll Tweaks",
+                         "slug":  "scrolltweaks"
+                     },
+                     {
+                         "title":  "Searchables",
+                         "slug":  "searchables"
+                     },
+                     {
+                         "title":  "Secure Skins",
+                         "slug":  "secureskins"
+                     },
+                     {
+                         "title":  "Shake Tweaks",
+                         "slug":  "shaketweaks"
+                     },
+                     {
+                         "title":  "Shield Statuses",
+                         "slug":  "shield-statuses"
+                     },
+                     {
+                         "title":  "Simple Nick Hider",
+                         "slug":  "simple-nick-hider"
+                     },
+                     {
+                         "title":  "Simple Voice Chat",
+                         "slug":  "simple-voice-chat"
+                     },
+                     {
+                         "title":  "Skyboxify",
+                         "slug":  "skyboxify"
+                     },
+                     {
+                         "title":  "Slipstream",
+                         "slug":  "slipstream"
+                     },
+                     {
+                         "title":  "Smooth Scrolling Refurbished",
+                         "slug":  "smooth-scrolling-refurbished"
+                     },
+                     {
+                         "title":  "Smooth Skies",
+                         "slug":  "smooth-skies"
+                     },
+                     {
+                         "title":  "Sodium",
+                         "slug":  "sodium"
+                     },
+                     {
+                         "title":  "Sodium Extra",
+                         "slug":  "sodium-extra"
+                     },
+                     {
+                         "title":  "Sodium Shadowy Path Blocks (SSPB)",
+                         "slug":  "sodium-shadowy-path-blocks"
+                     },
+                     {
+                         "title":  "spark",
+                         "slug":  "spark"
+                     },
+                     {
+                         "title":  "Status Effect Bars",
+                         "slug":  "status-effect-bars"
+                     },
+                     {
+                         "title":  "TCDCommons API",
+                         "slug":  "tcdcommons"
+                     },
+                     {
+                         "title":  "Text Placeholder API",
+                         "slug":  "placeholder-api"
+                     },
+                     {
+                         "title":  "Tooltip Scroll",
+                         "slug":  "tooltip-scroll"
+                     },
+                     {
+                         "title":  "ukulib",
+                         "slug":  "ukulib"
+                     },
+                     {
+                         "title":  "uku\u0027s Armor HUD",
+                         "slug":  "ukus-armor-hud"
+                     },
+                     {
+                         "title":  "UniLib",
+                         "slug":  "unilib"
+                     },
+                     {
+                         "title":  "Very Many Players (Fabric)",
+                         "slug":  "vmp-fabric"
+                     },
+                     {
+                         "title":  "WalksyLib",
+                         "slug":  "walksylib"
+                     },
+                     {
+                         "title":  "wWaypoints",
+                         "slug":  "wwaypoints"
+                     },
+                     {
+                         "title":  "Xaero\u0027s Minimap",
+                         "slug":  "xaeros-minimap"
+                     },
+                     {
+                         "title":  "Xaero\u0027s World Map",
+                         "slug":  "xaeros-world-map"
+                     },
+                     {
+                         "title":  "YetAnotherConfigLib (YACL)",
+                         "slug":  "yacl"
+                     },
+                     {
+                         "title":  "Zoomify (Zoom)",
+                         "slug":  "zoomify"
+                     }
+                 ],
+        "shaders":  [
+                        {
+                            "title":  "Complementary Shaders - Reimagined",
+                            "slug":  "complementary-reimagined"
+                        },
+                        {
+                            "title":  "Complementary Shaders - Unbound",
+                            "slug":  "complementary-unbound"
+                        },
+                        {
+                            "title":  "BSL Shaders",
+                            "slug":  "bsl-shaders"
+                        },
+                        {
+                            "title":  "MakeUp - Ultra Fast",
+                            "slug":  "makeup-ultra-fast-shaders"
+                        },
+                        {
+                            "title":  "Bliss Shaders",
+                            "slug":  "bliss-shader"
+                        },
+                        {
+                            "title":  "Mellow",
+                            "slug":  "mellow"
+                        },
+                        {
+                            "title":  "AstraLex Shaders",
+                            "slug":  "astralex"
+                        },
+                        {
+                            "title":  "Miniature Shader",
+                            "slug":  "miniature-shader"
+                        },
+                        {
+                            "title":  "I Like Vanilla",
+                            "slug":  "i-like-vanilla"
+                        },
+                        {
+                            "title":  "Noble Shaders",
+                            "slug":  "noble"
+                        },
+                        {
+                            "title":  "Bloop Shaders",
+                            "slug":  "bloop-shaders"
+                        },
+                        {
+                            "title":  "Clarity",
+                            "slug":  "clarityshader"
+                        },
+                        {
+                            "title":  "RedHat Shaders",
+                            "slug":  "redhat-shaders"
+                        },
+                        {
+                            "title":  "Pegasus Shaders",
+                            "slug":  "pegasus"
+                        },
+                        {
+                            "title":  "BVS - Best Vanilla Shader",
+                            "slug":  "bvs"
+                        },
+                        {
+                            "title":  "Just Colored Lighting",
+                            "slug":  "just-colored-lighting"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Vibrant Shaders",
+                            "slug":  "sildurs-vibrant-shaders"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Enhanced Default Shaders",
+                            "slug":  "sildurs-enhanced-default-shaders"
+                        },
+                        {
+                            "title":  "LIGHT Shaders",
+                            "slug":  "light-shaders"
+                        },
+                        {
+                            "title":  "Reverie",
+                            "slug":  "reverie_shader"
+                        },
+                        {
+                            "title":  "OPAL Shaders",
+                            "slug":  "opal-shaders"
+                        },
+                        {
+                            "title":  "Alpha Piscium",
+                            "slug":  "alpha-piscium"
+                        },
+                        {
+                            "title":  "TrueLightFX Lite",
+                            "slug":  "truelight-fx-lite"
+                        },
+                        {
+                            "title":  "PixelCraft Shaders",
+                            "slug":  "pixelcraft-shaders"
+                        },
+                        {
+                            "title":  "Aurora Fantasy",
+                            "slug":  "aurora-fantasy"
+                        },
+                        {
+                            "title":  "Vanilla Enhanced",
+                            "slug":  "vanilla_enhance"
+                        },
+                        {
+                            "title":  "Spooklementary",
+                            "slug":  "spooklementary"
+                        }
+                    ]
+    },
+    {
+        "id":  "Malvo_26_4",
+        "name":  "Malvo 26.4",
+        "version":  "1.2.9",
+        "minecraft":  "26.4.1",
+        "date":  "2026-12-29",
+        "malvo":  23,
+        "mods":  [
+                     {
+                         "title":  "[EMF] Entity Model Features",
+                         "slug":  "entity-model-features"
+                     },
+                     {
+                         "title":  "[ESF] Entity Sound Features",
+                         "slug":  "esf"
+                     },
+                     {
+                         "title":  "[ETF] Entity Texture Features",
+                         "slug":  "entitytexturefeatures"
+                     },
+                     {
+                         "title":  "3D Skin Layers",
+                         "slug":  "3dskinlayers"
+                     },
+                     {
+                         "title":  "Animatica Refabricated",
+                         "slug":  "animaticarefabricated"
+                     },
+                     {
+                         "title":  "AppleSkin",
+                         "slug":  "appleskin"
+                     },
+                     {
+                         "title":  "Architectury API",
+                         "slug":  "architectury-api"
+                     },
+                     {
+                         "title":  "Async Logger",
+                         "slug":  "asynclogger"
+                     },
+                     {
+                         "title":  "Better Night Vision",
+                         "slug":  "betternightvision"
+                     },
+                     {
+                         "title":  "Better Screens",
+                         "slug":  "better-screens"
+                     },
+                     {
+                         "title":  "Better Statistics Screen",
+                         "slug":  "better-stats"
+                     },
+                     {
+                         "title":  "Chat Block",
+                         "slug":  "chatblock"
+                     },
+                     {
+                         "title":  "Cloth Config API",
+                         "slug":  "cloth-config"
+                     },
+                     {
+                         "title":  "Collective",
+                         "slug":  "collective"
+                     },
+                     {
+                         "title":  "Concurrent Chunk Management Engine (Fabric)",
+                         "slug":  "c2me-fabric"
+                     },
+                     {
+                         "title":  "Confirm Disconnect",
+                         "slug":  "confirm-disconnect"
+                     },
+                     {
+                         "title":  "Confirm Reset Keys",
+                         "slug":  "confirmresetkeys"
+                     },
+                     {
+                         "title":  "Controlling",
+                         "slug":  "controlling"
+                     },
+                     {
+                         "title":  "Cubes Without Borders",
+                         "slug":  "cubes-without-borders"
+                     },
+                     {
+                         "title":  "Cull Fewer Leaves",
+                         "slug":  "cull-fewer-leaves"
+                     },
+                     {
+                         "title":  "Custom Block Highlight (Outline / Overlay)",
+                         "slug":  "custom-block-highlight"
+                     },
+                     {
+                         "title":  "Debugify",
+                         "slug":  "debugify"
+                     },
+                     {
+                         "title":  "Detail Armor Bar Reconstructed",
+                         "slug":  "detail-armor-bar-reconstructed"
+                     },
+                     {
+                         "title":  "Dropped Item Tweaks",
+                         "slug":  "droppeditemtweaks"
+                     },
+                     {
+                         "title":  "Dynamic FPS",
+                         "slug":  "dynamic-fps"
+                     },
+                     {
+                         "title":  "EclipseUI",
+                         "slug":  "eclipseui"
+                     },
+                     {
+                         "title":  "Effect Timer Plus",
+                         "slug":  "effecttimerplus"
+                     },
+                     {
+                         "title":  "Entity Culling",
+                         "slug":  "entityculling"
+                     },
+                     {
+                         "title":  "Fabric API",
+                         "slug":  "fabric-api"
+                     },
+                     {
+                         "title":  "Fabric Language Kotlin",
+                         "slug":  "fabric-language-kotlin"
+                     },
+                     {
+                         "title":  "Fast Server Pings",
+                         "slug":  "fastserverpings"
+                     },
+                     {
+                         "title":  "Faster Shadow Mapper [FSM]",
+                         "slug":  "faster-shadow-mapper"
+                     },
+                     {
+                         "title":  "FerriteCore",
+                         "slug":  "ferrite-core"
+                     },
+                     {
+                         "title":  "Freelook (Perspective Mod)",
+                         "slug":  "freelook-oneconfig"
+                     },
+                     {
+                         "title":  "Fzzy Config",
+                         "slug":  "fzzy-config"
+                     },
+                     {
+                         "title":  "Gnetum",
+                         "slug":  "gnetum"
+                     },
+                     {
+                         "title":  "ImmediatelyFast",
+                         "slug":  "immediatelyfast"
+                     },
+                     {
+                         "title":  "Iris Shaders",
+                         "slug":  "iris"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite",
+                         "slug":  "itemphysic-lite"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite Config",
+                         "slug":  "itemphysicliteconfig"
+                     },
+                     {
+                         "title":  "Ixeris",
+                         "slug":  "ixeris"
+                     },
+                     {
+                         "title":  "LambdaBetterGrass",
+                         "slug":  "lambdabettergrass"
+                     },
+                     {
+                         "title":  "LambDynamicLights - Dynamic Lights",
+                         "slug":  "lambdynamiclights"
+                     },
+                     {
+                         "title":  "LibJF",
+                         "slug":  "libjf"
+                     },
+                     {
+                         "title":  "Lithium",
+                         "slug":  "lithium"
+                     },
+                     {
+                         "title":  "LootBeams (Fabric)",
+                         "slug":  "lootbeams-manorrahamim"
+                     },
+                     {
+                         "title":  "MidnightLib",
+                         "slug":  "midnightlib"
+                     },
+                     {
+                         "title":  "Mod Menu",
+                         "slug":  "modmenu"
+                     },
+                     {
+                         "title":  "ModernFix-mVUS",
+                         "slug":  "modernfix-mvus"
+                     },
+                     {
+                         "title":  "Mount Opacity",
+                         "slug":  "mountopacity"
+                     },
+                     {
+                         "title":  "NBT Autocomplete",
+                         "slug":  "nbt-autocomplete"
+                     },
+                     {
+                         "title":  "No Chat Restrictions",
+                         "slug":  "no-chat-restrictions"
+                     },
+                     {
+                         "title":  "Not Enough Crashes",
+                         "slug":  "notenoughcrashes"
+                     },
+                     {
+                         "title":  "Numerical Enchantments",
+                         "slug":  "numerical-enchantments"
+                     },
+                     {
+                         "title":  "Optimized Block Entities [OBE]",
+                         "slug":  "obe"
+                     },
+                     {
+                         "title":  "Overlay Tweaks",
+                         "slug":  "overlaytweaks"
+                     },
+                     {
+                         "title":  "Packed Packs",
+                         "slug":  "packed-packs"
+                     },
+                     {
+                         "title":  "Particle Core",
+                         "slug":  "particle-core"
+                     },
+                     {
+                         "title":  "quick pack",
+                         "slug":  "quick-pack"
+                     },
+                     {
+                         "title":  "Remember My Txt",
+                         "slug":  "remember-my-txt"
+                     },
+                     {
+                         "title":  "Render Tweaks",
+                         "slug":  "rendertweaks"
+                     },
+                     {
+                         "title":  "Resourceful Config",
+                         "slug":  "resourceful-config"
+                     },
+                     {
+                         "title":  "Respackopts",
+                         "slug":  "respackopts"
+                     },
+                     {
+                         "title":  "ScalableLux",
+                         "slug":  "scalablelux"
+                     },
+                     {
+                         "title":  "Sciophobia",
+                         "slug":  "sciophobia"
+                     },
+                     {
+                         "title":  "Scroll Tweaks",
+                         "slug":  "scrolltweaks"
+                     },
+                     {
+                         "title":  "Searchables",
+                         "slug":  "searchables"
+                     },
+                     {
+                         "title":  "Secure Skins",
+                         "slug":  "secureskins"
+                     },
+                     {
+                         "title":  "Shake Tweaks",
+                         "slug":  "shaketweaks"
+                     },
+                     {
+                         "title":  "Shield Statuses",
+                         "slug":  "shield-statuses"
+                     },
+                     {
+                         "title":  "Simple Nick Hider",
+                         "slug":  "simple-nick-hider"
+                     },
+                     {
+                         "title":  "Simple Voice Chat",
+                         "slug":  "simple-voice-chat"
+                     },
+                     {
+                         "title":  "Skyboxify",
+                         "slug":  "skyboxify"
+                     },
+                     {
+                         "title":  "Slipstream",
+                         "slug":  "slipstream"
+                     },
+                     {
+                         "title":  "Smooth Scrolling Refurbished",
+                         "slug":  "smooth-scrolling-refurbished"
+                     },
+                     {
+                         "title":  "Smooth Skies",
+                         "slug":  "smooth-skies"
+                     },
+                     {
+                         "title":  "Sodium",
+                         "slug":  "sodium"
+                     },
+                     {
+                         "title":  "Sodium Extra",
+                         "slug":  "sodium-extra"
+                     },
+                     {
+                         "title":  "Sodium Shadowy Path Blocks (SSPB)",
+                         "slug":  "sodium-shadowy-path-blocks"
+                     },
+                     {
+                         "title":  "spark",
+                         "slug":  "spark"
+                     },
+                     {
+                         "title":  "Status Effect Bars",
+                         "slug":  "status-effect-bars"
+                     },
+                     {
+                         "title":  "TCDCommons API",
+                         "slug":  "tcdcommons"
+                     },
+                     {
+                         "title":  "Text Placeholder API",
+                         "slug":  "placeholder-api"
+                     },
+                     {
+                         "title":  "Tooltip Scroll",
+                         "slug":  "tooltip-scroll"
+                     },
+                     {
+                         "title":  "ukulib",
+                         "slug":  "ukulib"
+                     },
+                     {
+                         "title":  "uku\u0027s Armor HUD",
+                         "slug":  "ukus-armor-hud"
+                     },
+                     {
+                         "title":  "UniLib",
+                         "slug":  "unilib"
+                     },
+                     {
+                         "title":  "Very Many Players (Fabric)",
+                         "slug":  "vmp-fabric"
+                     },
+                     {
+                         "title":  "WalksyLib",
+                         "slug":  "walksylib"
+                     },
+                     {
+                         "title":  "wWaypoints",
+                         "slug":  "wwaypoints"
+                     },
+                     {
+                         "title":  "YetAnotherConfigLib (YACL)",
+                         "slug":  "yacl"
+                     },
+                     {
+                         "title":  "Zoomify (Zoom)",
+                         "slug":  "zoomify"
+                     }
+                 ],
+        "shaders":  [
+                        {
+                            "title":  "Complementary Shaders - Reimagined",
+                            "slug":  "complementary-reimagined"
+                        },
+                        {
+                            "title":  "Complementary Shaders - Unbound",
+                            "slug":  "complementary-unbound"
+                        },
+                        {
+                            "title":  "BSL Shaders",
+                            "slug":  "bsl-shaders"
+                        },
+                        {
+                            "title":  "MakeUp - Ultra Fast",
+                            "slug":  "makeup-ultra-fast-shaders"
+                        },
+                        {
+                            "title":  "Bliss Shaders",
+                            "slug":  "bliss-shader"
+                        },
+                        {
+                            "title":  "Mellow",
+                            "slug":  "mellow"
+                        },
+                        {
+                            "title":  "AstraLex Shaders",
+                            "slug":  "astralex"
+                        },
+                        {
+                            "title":  "Miniature Shader",
+                            "slug":  "miniature-shader"
+                        },
+                        {
+                            "title":  "I Like Vanilla",
+                            "slug":  "i-like-vanilla"
+                        },
+                        {
+                            "title":  "Noble Shaders",
+                            "slug":  "noble"
+                        },
+                        {
+                            "title":  "Bloop Shaders",
+                            "slug":  "bloop-shaders"
+                        },
+                        {
+                            "title":  "Clarity",
+                            "slug":  "clarityshader"
+                        },
+                        {
+                            "title":  "RedHat Shaders",
+                            "slug":  "redhat-shaders"
+                        },
+                        {
+                            "title":  "Pegasus Shaders",
+                            "slug":  "pegasus"
+                        },
+                        {
+                            "title":  "BVS - Best Vanilla Shader",
+                            "slug":  "bvs"
+                        },
+                        {
+                            "title":  "Just Colored Lighting",
+                            "slug":  "just-colored-lighting"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Vibrant Shaders",
+                            "slug":  "sildurs-vibrant-shaders"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Enhanced Default Shaders",
+                            "slug":  "sildurs-enhanced-default-shaders"
+                        },
+                        {
+                            "title":  "LIGHT Shaders",
+                            "slug":  "light-shaders"
+                        },
+                        {
+                            "title":  "Reverie",
+                            "slug":  "reverie_shader"
+                        },
+                        {
+                            "title":  "OPAL Shaders",
+                            "slug":  "opal-shaders"
+                        },
+                        {
+                            "title":  "Alpha Piscium",
+                            "slug":  "alpha-piscium"
+                        },
+                        {
+                            "title":  "TrueLightFX Lite",
+                            "slug":  "truelight-fx-lite"
+                        },
+                        {
+                            "title":  "PixelCraft Shaders",
+                            "slug":  "pixelcraft-shaders"
+                        },
+                        {
+                            "title":  "Aurora Fantasy",
+                            "slug":  "aurora-fantasy"
+                        },
+                        {
+                            "title":  "Vanilla Enhanced",
+                            "slug":  "vanilla_enhance"
+                        },
+                        {
+                            "title":  "Spooklementary",
+                            "slug":  "spooklementary"
+                        }
+                    ]
+    },
+    {
+        "id":  "Malvo_Pack",
+        "name":  "Malvo Pack",
+        "version":  "1.2.9",
+        "minecraft":  "26.3",
+        "date":  "2026-12-29",
+        "malvo":  23,
+        "mods":  [
+                     {
+                         "title":  "[EMF] Entity Model Features",
+                         "slug":  "entity-model-features"
+                     },
+                     {
+                         "title":  "[ESF] Entity Sound Features",
+                         "slug":  "esf"
+                     },
+                     {
+                         "title":  "[ETF] Entity Texture Features",
+                         "slug":  "entitytexturefeatures"
+                     },
+                     {
+                         "title":  "3D Skin Layers",
+                         "slug":  "3dskinlayers"
+                     },
+                     {
+                         "title":  "Animatica Refabricated",
+                         "slug":  "animaticarefabricated"
+                     },
+                     {
+                         "title":  "AppleSkin",
+                         "slug":  "appleskin"
+                     },
+                     {
+                         "title":  "Architectury API",
+                         "slug":  "architectury-api"
+                     },
+                     {
+                         "title":  "Async Logger",
+                         "slug":  "asynclogger"
+                     },
+                     {
+                         "title":  "Better Night Vision",
+                         "slug":  "betternightvision"
+                     },
+                     {
+                         "title":  "Better Screens",
+                         "slug":  "better-screens"
+                     },
+                     {
+                         "title":  "Better Statistics Screen",
+                         "slug":  "better-stats"
+                     },
+                     {
+                         "title":  "Chat Block",
+                         "slug":  "chatblock"
+                     },
+                     {
+                         "title":  "Cloth Config API",
+                         "slug":  "cloth-config"
+                     },
+                     {
+                         "title":  "Collective",
+                         "slug":  "collective"
+                     },
+                     {
+                         "title":  "Concurrent Chunk Management Engine (Fabric)",
+                         "slug":  "c2me-fabric"
+                     },
+                     {
+                         "title":  "Confirm Disconnect",
+                         "slug":  "confirm-disconnect"
+                     },
+                     {
+                         "title":  "Confirm Reset Keys",
+                         "slug":  "confirmresetkeys"
+                     },
+                     {
+                         "title":  "Controlling",
+                         "slug":  "controlling"
+                     },
+                     {
+                         "title":  "Cubes Without Borders",
+                         "slug":  "cubes-without-borders"
+                     },
+                     {
+                         "title":  "Cull Fewer Leaves",
+                         "slug":  "cull-fewer-leaves"
+                     },
+                     {
+                         "title":  "Custom Block Highlight (Outline / Overlay)",
+                         "slug":  "custom-block-highlight"
+                     },
+                     {
+                         "title":  "Debugify",
+                         "slug":  "debugify"
+                     },
+                     {
+                         "title":  "Detail Armor Bar Reconstructed",
+                         "slug":  "detail-armor-bar-reconstructed"
+                     },
+                     {
+                         "title":  "Dropped Item Tweaks",
+                         "slug":  "droppeditemtweaks"
+                     },
+                     {
+                         "title":  "Dynamic FPS",
+                         "slug":  "dynamic-fps"
+                     },
+                     {
+                         "title":  "EclipseUI",
+                         "slug":  "eclipseui"
+                     },
+                     {
+                         "title":  "Effect Timer Plus",
+                         "slug":  "effecttimerplus"
+                     },
+                     {
+                         "title":  "Entity Culling",
+                         "slug":  "entityculling"
+                     },
+                     {
+                         "title":  "Fabric API",
+                         "slug":  "fabric-api"
+                     },
+                     {
+                         "title":  "Fabric Language Kotlin",
+                         "slug":  "fabric-language-kotlin"
+                     },
+                     {
+                         "title":  "Fast Server Pings",
+                         "slug":  "fastserverpings"
+                     },
+                     {
+                         "title":  "Faster Shadow Mapper [FSM]",
+                         "slug":  "faster-shadow-mapper"
+                     },
+                     {
+                         "title":  "FerriteCore",
+                         "slug":  "ferrite-core"
+                     },
+                     {
+                         "title":  "Freelook (Perspective Mod)",
+                         "slug":  "freelook-oneconfig"
+                     },
+                     {
+                         "title":  "Fzzy Config",
+                         "slug":  "fzzy-config"
+                     },
+                     {
+                         "title":  "Gnetum",
+                         "slug":  "gnetum"
+                     },
+                     {
+                         "title":  "ImmediatelyFast",
+                         "slug":  "immediatelyfast"
+                     },
+                     {
+                         "title":  "Iris Shaders",
+                         "slug":  "iris"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite",
+                         "slug":  "itemphysic-lite"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite Config",
+                         "slug":  "itemphysicliteconfig"
+                     },
+                     {
+                         "title":  "Ixeris",
+                         "slug":  "ixeris"
+                     },
+                     {
+                         "title":  "LambdaBetterGrass",
+                         "slug":  "lambdabettergrass"
+                     },
+                     {
+                         "title":  "LambDynamicLights - Dynamic Lights",
+                         "slug":  "lambdynamiclights"
+                     },
+                     {
+                         "title":  "LibJF",
+                         "slug":  "libjf"
+                     },
+                     {
+                         "title":  "Lithium",
+                         "slug":  "lithium"
+                     },
+                     {
+                         "title":  "LootBeams (Fabric)",
+                         "slug":  "lootbeams-manorrahamim"
+                     },
+                     {
+                         "title":  "MidnightLib",
+                         "slug":  "midnightlib"
+                     },
+                     {
+                         "title":  "Mod Menu",
+                         "slug":  "modmenu"
+                     },
+                     {
+                         "title":  "ModernFix-mVUS",
+                         "slug":  "modernfix-mvus"
+                     },
+                     {
+                         "title":  "Mount Opacity",
+                         "slug":  "mountopacity"
+                     },
+                     {
+                         "title":  "Mouse Wheelie",
+                         "slug":  "mouse-wheelie"
+                     },
+                     {
+                         "title":  "NBT Autocomplete",
+                         "slug":  "nbt-autocomplete"
+                     },
+                     {
+                         "title":  "No Chat Restrictions",
+                         "slug":  "no-chat-restrictions"
+                     },
+                     {
+                         "title":  "Not Enough Crashes",
+                         "slug":  "notenoughcrashes"
+                     },
+                     {
+                         "title":  "Numerical Enchantments",
+                         "slug":  "numerical-enchantments"
+                     },
+                     {
+                         "title":  "Optimized Block Entities [OBE]",
+                         "slug":  "obe"
+                     },
+                     {
+                         "title":  "Overlay Tweaks",
+                         "slug":  "overlaytweaks"
+                     },
+                     {
+                         "title":  "Packed Packs",
+                         "slug":  "packed-packs"
+                     },
+                     {
+                         "title":  "Particle Core",
+                         "slug":  "particle-core"
+                     },
+                     {
+                         "title":  "quick pack",
+                         "slug":  "quick-pack"
+                     },
+                     {
+                         "title":  "Remember My Txt",
+                         "slug":  "remember-my-txt"
+                     },
+                     {
+                         "title":  "Render Tweaks",
+                         "slug":  "rendertweaks"
+                     },
+                     {
+                         "title":  "Resourceful Config",
+                         "slug":  "resourceful-config"
+                     },
+                     {
+                         "title":  "Respackopts",
+                         "slug":  "respackopts"
+                     },
+                     {
+                         "title":  "ScalableLux",
+                         "slug":  "scalablelux"
+                     },
+                     {
+                         "title":  "Sciophobia",
+                         "slug":  "sciophobia"
+                     },
+                     {
+                         "title":  "Scroll Tweaks",
+                         "slug":  "scrolltweaks"
+                     },
+                     {
+                         "title":  "Searchables",
+                         "slug":  "searchables"
+                     },
+                     {
+                         "title":  "Secure Skins",
+                         "slug":  "secureskins"
+                     },
+                     {
+                         "title":  "Shake Tweaks",
+                         "slug":  "shaketweaks"
+                     },
+                     {
+                         "title":  "Shield Statuses",
+                         "slug":  "shield-statuses"
+                     },
+                     {
+                         "title":  "Simple Nick Hider",
+                         "slug":  "simple-nick-hider"
+                     },
+                     {
+                         "title":  "Simple Voice Chat",
+                         "slug":  "simple-voice-chat"
+                     },
+                     {
+                         "title":  "Skyboxify",
+                         "slug":  "skyboxify"
+                     },
+                     {
+                         "title":  "Slipstream",
+                         "slug":  "slipstream"
+                     },
+                     {
+                         "title":  "Smooth Scrolling Refurbished",
+                         "slug":  "smooth-scrolling-refurbished"
+                     },
+                     {
+                         "title":  "Smooth Skies",
+                         "slug":  "smooth-skies"
+                     },
+                     {
+                         "title":  "Sodium",
+                         "slug":  "sodium"
+                     },
+                     {
+                         "title":  "Sodium Extra",
+                         "slug":  "sodium-extra"
+                     },
+                     {
+                         "title":  "Sodium Shadowy Path Blocks (SSPB)",
+                         "slug":  "sodium-shadowy-path-blocks"
+                     },
+                     {
+                         "title":  "spark",
+                         "slug":  "spark"
+                     },
+                     {
+                         "title":  "Status Effect Bars",
+                         "slug":  "status-effect-bars"
+                     },
+                     {
+                         "title":  "TCDCommons API",
+                         "slug":  "tcdcommons"
+                     },
+                     {
+                         "title":  "Text Placeholder API",
+                         "slug":  "placeholder-api"
+                     },
+                     {
+                         "title":  "Tooltip Scroll",
+                         "slug":  "tooltip-scroll"
+                     },
+                     {
+                         "title":  "ukulib",
+                         "slug":  "ukulib"
+                     },
+                     {
+                         "title":  "uku\u0027s Armor HUD",
+                         "slug":  "ukus-armor-hud"
+                     },
+                     {
+                         "title":  "UniLib",
+                         "slug":  "unilib"
+                     },
+                     {
+                         "title":  "Very Many Players (Fabric)",
+                         "slug":  "vmp-fabric"
+                     },
+                     {
+                         "title":  "WalksyLib",
+                         "slug":  "walksylib"
+                     },
+                     {
+                         "title":  "wWaypoints",
+                         "slug":  "wwaypoints"
+                     },
+                     {
+                         "title":  "Xaero\u0027s Minimap",
+                         "slug":  "xaeros-minimap"
+                     },
+                     {
+                         "title":  "Xaero\u0027s World Map",
+                         "slug":  "xaeros-world-map"
+                     },
+                     {
+                         "title":  "YetAnotherConfigLib (YACL)",
+                         "slug":  "yacl"
+                     },
+                     {
+                         "title":  "Zoomify (Zoom)",
+                         "slug":  "zoomify"
+                     }
+                 ],
+        "shaders":  [
+                        {
+                            "title":  "Complementary Shaders - Reimagined",
+                            "slug":  "complementary-reimagined"
+                        },
+                        {
+                            "title":  "Complementary Shaders - Unbound",
+                            "slug":  "complementary-unbound"
+                        },
+                        {
+                            "title":  "BSL Shaders",
+                            "slug":  "bsl-shaders"
+                        },
+                        {
+                            "title":  "MakeUp - Ultra Fast",
+                            "slug":  "makeup-ultra-fast-shaders"
+                        },
+                        {
+                            "title":  "Bliss Shaders",
+                            "slug":  "bliss-shader"
+                        },
+                        {
+                            "title":  "Mellow",
+                            "slug":  "mellow"
+                        },
+                        {
+                            "title":  "AstraLex Shaders",
+                            "slug":  "astralex"
+                        },
+                        {
+                            "title":  "Miniature Shader",
+                            "slug":  "miniature-shader"
+                        },
+                        {
+                            "title":  "I Like Vanilla",
+                            "slug":  "i-like-vanilla"
+                        },
+                        {
+                            "title":  "Noble Shaders",
+                            "slug":  "noble"
+                        },
+                        {
+                            "title":  "Bloop Shaders",
+                            "slug":  "bloop-shaders"
+                        },
+                        {
+                            "title":  "Clarity",
+                            "slug":  "clarityshader"
+                        },
+                        {
+                            "title":  "RedHat Shaders",
+                            "slug":  "redhat-shaders"
+                        },
+                        {
+                            "title":  "Pegasus Shaders",
+                            "slug":  "pegasus"
+                        },
+                        {
+                            "title":  "BVS - Best Vanilla Shader",
+                            "slug":  "bvs"
+                        },
+                        {
+                            "title":  "Just Colored Lighting",
+                            "slug":  "just-colored-lighting"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Vibrant Shaders",
+                            "slug":  "sildurs-vibrant-shaders"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Enhanced Default Shaders",
+                            "slug":  "sildurs-enhanced-default-shaders"
+                        },
+                        {
+                            "title":  "LIGHT Shaders",
+                            "slug":  "light-shaders"
+                        },
+                        {
+                            "title":  "Reverie",
+                            "slug":  "reverie_shader"
+                        },
+                        {
+                            "title":  "OPAL Shaders",
+                            "slug":  "opal-shaders"
+                        },
+                        {
+                            "title":  "Alpha Piscium",
+                            "slug":  "alpha-piscium"
+                        },
+                        {
+                            "title":  "TrueLightFX Lite",
+                            "slug":  "truelight-fx-lite"
+                        },
+                        {
+                            "title":  "PixelCraft Shaders",
+                            "slug":  "pixelcraft-shaders"
+                        },
+                        {
+                            "title":  "Aurora Fantasy",
+                            "slug":  "aurora-fantasy"
+                        },
+                        {
+                            "title":  "Vanilla Enhanced",
+                            "slug":  "vanilla_enhance"
+                        },
+                        {
+                            "title":  "Spooklementary",
+                            "slug":  "spooklementary"
+                        }
+                    ]
+    },
+    {
+        "id":  "Malvo_26_4",
+        "name":  "Malvo 26.4",
+        "version":  "1.2.9",
+        "minecraft":  "26.4.1",
+        "date":  "2026-12-29",
+        "malvo":  23,
+        "mods":  [
+                     {
+                         "title":  "[EMF] Entity Model Features",
+                         "slug":  "entity-model-features"
+                     },
+                     {
+                         "title":  "[ESF] Entity Sound Features",
+                         "slug":  "esf"
+                     },
+                     {
+                         "title":  "[ETF] Entity Texture Features",
+                         "slug":  "entitytexturefeatures"
+                     },
+                     {
+                         "title":  "3D Skin Layers",
+                         "slug":  "3dskinlayers"
+                     },
+                     {
+                         "title":  "Animatica Refabricated",
+                         "slug":  "animaticarefabricated"
+                     },
+                     {
+                         "title":  "AppleSkin",
+                         "slug":  "appleskin"
+                     },
+                     {
+                         "title":  "Architectury API",
+                         "slug":  "architectury-api"
+                     },
+                     {
+                         "title":  "Async Logger",
+                         "slug":  "asynclogger"
+                     },
+                     {
+                         "title":  "Better Night Vision",
+                         "slug":  "betternightvision"
+                     },
+                     {
+                         "title":  "Better Screens",
+                         "slug":  "better-screens"
+                     },
+                     {
+                         "title":  "Better Statistics Screen",
+                         "slug":  "better-stats"
+                     },
+                     {
+                         "title":  "Chat Block",
+                         "slug":  "chatblock"
+                     },
+                     {
+                         "title":  "Cloth Config API",
+                         "slug":  "cloth-config"
+                     },
+                     {
+                         "title":  "Collective",
+                         "slug":  "collective"
+                     },
+                     {
+                         "title":  "Concurrent Chunk Management Engine (Fabric)",
+                         "slug":  "c2me-fabric"
+                     },
+                     {
+                         "title":  "Confirm Disconnect",
+                         "slug":  "confirm-disconnect"
+                     },
+                     {
+                         "title":  "Confirm Reset Keys",
+                         "slug":  "confirmresetkeys"
+                     },
+                     {
+                         "title":  "Controlling",
+                         "slug":  "controlling"
+                     },
+                     {
+                         "title":  "Cubes Without Borders",
+                         "slug":  "cubes-without-borders"
+                     },
+                     {
+                         "title":  "Cull Fewer Leaves",
+                         "slug":  "cull-fewer-leaves"
+                     },
+                     {
+                         "title":  "Custom Block Highlight (Outline / Overlay)",
+                         "slug":  "custom-block-highlight"
+                     },
+                     {
+                         "title":  "Debugify",
+                         "slug":  "debugify"
+                     },
+                     {
+                         "title":  "Detail Armor Bar Reconstructed",
+                         "slug":  "detail-armor-bar-reconstructed"
+                     },
+                     {
+                         "title":  "Dropped Item Tweaks",
+                         "slug":  "droppeditemtweaks"
+                     },
+                     {
+                         "title":  "Dynamic FPS",
+                         "slug":  "dynamic-fps"
+                     },
+                     {
+                         "title":  "EclipseUI",
+                         "slug":  "eclipseui"
+                     },
+                     {
+                         "title":  "Effect Timer Plus",
+                         "slug":  "effecttimerplus"
+                     },
+                     {
+                         "title":  "Entity Culling",
+                         "slug":  "entityculling"
+                     },
+                     {
+                         "title":  "Fabric API",
+                         "slug":  "fabric-api"
+                     },
+                     {
+                         "title":  "Fabric Language Kotlin",
+                         "slug":  "fabric-language-kotlin"
+                     },
+                     {
+                         "title":  "Fast Server Pings",
+                         "slug":  "fastserverpings"
+                     },
+                     {
+                         "title":  "Faster Shadow Mapper [FSM]",
+                         "slug":  "faster-shadow-mapper"
+                     },
+                     {
+                         "title":  "FerriteCore",
+                         "slug":  "ferrite-core"
+                     },
+                     {
+                         "title":  "Freelook (Perspective Mod)",
+                         "slug":  "freelook-oneconfig"
+                     },
+                     {
+                         "title":  "Fzzy Config",
+                         "slug":  "fzzy-config"
+                     },
+                     {
+                         "title":  "Gnetum",
+                         "slug":  "gnetum"
+                     },
+                     {
+                         "title":  "ImmediatelyFast",
+                         "slug":  "immediatelyfast"
+                     },
+                     {
+                         "title":  "Iris Shaders",
+                         "slug":  "iris"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite",
+                         "slug":  "itemphysic-lite"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite Config",
+                         "slug":  "itemphysicliteconfig"
+                     },
+                     {
+                         "title":  "Ixeris",
+                         "slug":  "ixeris"
+                     },
+                     {
+                         "title":  "LambdaBetterGrass",
+                         "slug":  "lambdabettergrass"
+                     },
+                     {
+                         "title":  "LambDynamicLights - Dynamic Lights",
+                         "slug":  "lambdynamiclights"
+                     },
+                     {
+                         "title":  "LibJF",
+                         "slug":  "libjf"
+                     },
+                     {
+                         "title":  "Lithium",
+                         "slug":  "lithium"
+                     },
+                     {
+                         "title":  "LootBeams (Fabric)",
+                         "slug":  "lootbeams-manorrahamim"
+                     },
+                     {
+                         "title":  "MidnightLib",
+                         "slug":  "midnightlib"
+                     },
+                     {
+                         "title":  "Mod Menu",
+                         "slug":  "modmenu"
+                     },
+                     {
+                         "title":  "ModernFix-mVUS",
+                         "slug":  "modernfix-mvus"
+                     },
+                     {
+                         "title":  "Mount Opacity",
+                         "slug":  "mountopacity"
+                     },
+                     {
+                         "title":  "NBT Autocomplete",
+                         "slug":  "nbt-autocomplete"
+                     },
+                     {
+                         "title":  "No Chat Restrictions",
+                         "slug":  "no-chat-restrictions"
+                     },
+                     {
+                         "title":  "Not Enough Crashes",
+                         "slug":  "notenoughcrashes"
+                     },
+                     {
+                         "title":  "Numerical Enchantments",
+                         "slug":  "numerical-enchantments"
+                     },
+                     {
+                         "title":  "Optimized Block Entities [OBE]",
+                         "slug":  "obe"
+                     },
+                     {
+                         "title":  "Overlay Tweaks",
+                         "slug":  "overlaytweaks"
+                     },
+                     {
+                         "title":  "Packed Packs",
+                         "slug":  "packed-packs"
+                     },
+                     {
+                         "title":  "Particle Core",
+                         "slug":  "particle-core"
+                     },
+                     {
+                         "title":  "quick pack",
+                         "slug":  "quick-pack"
+                     },
+                     {
+                         "title":  "Remember My Txt",
+                         "slug":  "remember-my-txt"
+                     },
+                     {
+                         "title":  "Render Tweaks",
+                         "slug":  "rendertweaks"
+                     },
+                     {
+                         "title":  "Resourceful Config",
+                         "slug":  "resourceful-config"
+                     },
+                     {
+                         "title":  "Respackopts",
+                         "slug":  "respackopts"
+                     },
+                     {
+                         "title":  "ScalableLux",
+                         "slug":  "scalablelux"
+                     },
+                     {
+                         "title":  "Sciophobia",
+                         "slug":  "sciophobia"
+                     },
+                     {
+                         "title":  "Scroll Tweaks",
+                         "slug":  "scrolltweaks"
+                     },
+                     {
+                         "title":  "Searchables",
+                         "slug":  "searchables"
+                     },
+                     {
+                         "title":  "Secure Skins",
+                         "slug":  "secureskins"
+                     },
+                     {
+                         "title":  "Shake Tweaks",
+                         "slug":  "shaketweaks"
+                     },
+                     {
+                         "title":  "Shield Statuses",
+                         "slug":  "shield-statuses"
+                     },
+                     {
+                         "title":  "Simple Nick Hider",
+                         "slug":  "simple-nick-hider"
+                     },
+                     {
+                         "title":  "Simple Voice Chat",
+                         "slug":  "simple-voice-chat"
+                     },
+                     {
+                         "title":  "Skyboxify",
+                         "slug":  "skyboxify"
+                     },
+                     {
+                         "title":  "Slipstream",
+                         "slug":  "slipstream"
+                     },
+                     {
+                         "title":  "Smooth Scrolling Refurbished",
+                         "slug":  "smooth-scrolling-refurbished"
+                     },
+                     {
+                         "title":  "Smooth Skies",
+                         "slug":  "smooth-skies"
+                     },
+                     {
+                         "title":  "Sodium",
+                         "slug":  "sodium"
+                     },
+                     {
+                         "title":  "Sodium Extra",
+                         "slug":  "sodium-extra"
+                     },
+                     {
+                         "title":  "Sodium Shadowy Path Blocks (SSPB)",
+                         "slug":  "sodium-shadowy-path-blocks"
+                     },
+                     {
+                         "title":  "spark",
+                         "slug":  "spark"
+                     },
+                     {
+                         "title":  "Status Effect Bars",
+                         "slug":  "status-effect-bars"
+                     },
+                     {
+                         "title":  "TCDCommons API",
+                         "slug":  "tcdcommons"
+                     },
+                     {
+                         "title":  "Text Placeholder API",
+                         "slug":  "placeholder-api"
+                     },
+                     {
+                         "title":  "Tooltip Scroll",
+                         "slug":  "tooltip-scroll"
+                     },
+                     {
+                         "title":  "ukulib",
+                         "slug":  "ukulib"
+                     },
+                     {
+                         "title":  "uku\u0027s Armor HUD",
+                         "slug":  "ukus-armor-hud"
+                     },
+                     {
+                         "title":  "UniLib",
+                         "slug":  "unilib"
+                     },
+                     {
+                         "title":  "Very Many Players (Fabric)",
+                         "slug":  "vmp-fabric"
+                     },
+                     {
+                         "title":  "WalksyLib",
+                         "slug":  "walksylib"
+                     },
+                     {
+                         "title":  "wWaypoints",
+                         "slug":  "wwaypoints"
+                     },
+                     {
+                         "title":  "YetAnotherConfigLib (YACL)",
+                         "slug":  "yacl"
+                     },
+                     {
+                         "title":  "Zoomify (Zoom)",
+                         "slug":  "zoomify"
+                     }
+                 ],
+        "shaders":  [
+                        {
+                            "title":  "Complementary Shaders - Reimagined",
+                            "slug":  "complementary-reimagined"
+                        },
+                        {
+                            "title":  "Complementary Shaders - Unbound",
+                            "slug":  "complementary-unbound"
+                        },
+                        {
+                            "title":  "BSL Shaders",
+                            "slug":  "bsl-shaders"
+                        },
+                        {
+                            "title":  "MakeUp - Ultra Fast",
+                            "slug":  "makeup-ultra-fast-shaders"
+                        },
+                        {
+                            "title":  "Bliss Shaders",
+                            "slug":  "bliss-shader"
+                        },
+                        {
+                            "title":  "Mellow",
+                            "slug":  "mellow"
+                        },
+                        {
+                            "title":  "AstraLex Shaders",
+                            "slug":  "astralex"
+                        },
+                        {
+                            "title":  "Miniature Shader",
+                            "slug":  "miniature-shader"
+                        },
+                        {
+                            "title":  "I Like Vanilla",
+                            "slug":  "i-like-vanilla"
+                        },
+                        {
+                            "title":  "Noble Shaders",
+                            "slug":  "noble"
+                        },
+                        {
+                            "title":  "Bloop Shaders",
+                            "slug":  "bloop-shaders"
+                        },
+                        {
+                            "title":  "Clarity",
+                            "slug":  "clarityshader"
+                        },
+                        {
+                            "title":  "RedHat Shaders",
+                            "slug":  "redhat-shaders"
+                        },
+                        {
+                            "title":  "Pegasus Shaders",
+                            "slug":  "pegasus"
+                        },
+                        {
+                            "title":  "BVS - Best Vanilla Shader",
+                            "slug":  "bvs"
+                        },
+                        {
+                            "title":  "Just Colored Lighting",
+                            "slug":  "just-colored-lighting"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Vibrant Shaders",
+                            "slug":  "sildurs-vibrant-shaders"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Enhanced Default Shaders",
+                            "slug":  "sildurs-enhanced-default-shaders"
+                        },
+                        {
+                            "title":  "LIGHT Shaders",
+                            "slug":  "light-shaders"
+                        },
+                        {
+                            "title":  "Reverie",
+                            "slug":  "reverie_shader"
+                        },
+                        {
+                            "title":  "OPAL Shaders",
+                            "slug":  "opal-shaders"
+                        },
+                        {
+                            "title":  "Alpha Piscium",
+                            "slug":  "alpha-piscium"
+                        },
+                        {
+                            "title":  "TrueLightFX Lite",
+                            "slug":  "truelight-fx-lite"
+                        },
+                        {
+                            "title":  "PixelCraft Shaders",
+                            "slug":  "pixelcraft-shaders"
+                        },
+                        {
+                            "title":  "Aurora Fantasy",
+                            "slug":  "aurora-fantasy"
+                        },
+                        {
+                            "title":  "Vanilla Enhanced",
+                            "slug":  "vanilla_enhance"
+                        },
+                        {
+                            "title":  "Spooklementary",
+                            "slug":  "spooklementary"
+                        }
+                    ]
+    },
+    {
+        "id":  "Malvo_Pack",
+        "name":  "Malvo Pack",
+        "version":  "1.2.9",
+        "minecraft":  "26.3",
+        "date":  "2026-12-29",
+        "malvo":  23,
+        "mods":  [
+                     {
+                         "title":  "[EMF] Entity Model Features",
+                         "slug":  "entity-model-features"
+                     },
+                     {
+                         "title":  "[ESF] Entity Sound Features",
+                         "slug":  "esf"
+                     },
+                     {
+                         "title":  "[ETF] Entity Texture Features",
+                         "slug":  "entitytexturefeatures"
+                     },
+                     {
+                         "title":  "3D Skin Layers",
+                         "slug":  "3dskinlayers"
+                     },
+                     {
+                         "title":  "Animatica Refabricated",
+                         "slug":  "animaticarefabricated"
+                     },
+                     {
+                         "title":  "AppleSkin",
+                         "slug":  "appleskin"
+                     },
+                     {
+                         "title":  "Architectury API",
+                         "slug":  "architectury-api"
+                     },
+                     {
+                         "title":  "Async Logger",
+                         "slug":  "asynclogger"
+                     },
+                     {
+                         "title":  "Better Night Vision",
+                         "slug":  "betternightvision"
+                     },
+                     {
+                         "title":  "Better Screens",
+                         "slug":  "better-screens"
+                     },
+                     {
+                         "title":  "Better Statistics Screen",
+                         "slug":  "better-stats"
+                     },
+                     {
+                         "title":  "Chat Block",
+                         "slug":  "chatblock"
+                     },
+                     {
+                         "title":  "Cloth Config API",
+                         "slug":  "cloth-config"
+                     },
+                     {
+                         "title":  "Collective",
+                         "slug":  "collective"
+                     },
+                     {
+                         "title":  "Concurrent Chunk Management Engine (Fabric)",
+                         "slug":  "c2me-fabric"
+                     },
+                     {
+                         "title":  "Confirm Disconnect",
+                         "slug":  "confirm-disconnect"
+                     },
+                     {
+                         "title":  "Confirm Reset Keys",
+                         "slug":  "confirmresetkeys"
+                     },
+                     {
+                         "title":  "Controlling",
+                         "slug":  "controlling"
+                     },
+                     {
+                         "title":  "Cubes Without Borders",
+                         "slug":  "cubes-without-borders"
+                     },
+                     {
+                         "title":  "Cull Fewer Leaves",
+                         "slug":  "cull-fewer-leaves"
+                     },
+                     {
+                         "title":  "Custom Block Highlight (Outline / Overlay)",
+                         "slug":  "custom-block-highlight"
+                     },
+                     {
+                         "title":  "Debugify",
+                         "slug":  "debugify"
+                     },
+                     {
+                         "title":  "Detail Armor Bar Reconstructed",
+                         "slug":  "detail-armor-bar-reconstructed"
+                     },
+                     {
+                         "title":  "Dropped Item Tweaks",
+                         "slug":  "droppeditemtweaks"
+                     },
+                     {
+                         "title":  "Dynamic FPS",
+                         "slug":  "dynamic-fps"
+                     },
+                     {
+                         "title":  "EclipseUI",
+                         "slug":  "eclipseui"
+                     },
+                     {
+                         "title":  "Effect Timer Plus",
+                         "slug":  "effecttimerplus"
+                     },
+                     {
+                         "title":  "Entity Culling",
+                         "slug":  "entityculling"
+                     },
+                     {
+                         "title":  "Fabric API",
+                         "slug":  "fabric-api"
+                     },
+                     {
+                         "title":  "Fabric Language Kotlin",
+                         "slug":  "fabric-language-kotlin"
+                     },
+                     {
+                         "title":  "Fast Server Pings",
+                         "slug":  "fastserverpings"
+                     },
+                     {
+                         "title":  "Faster Shadow Mapper [FSM]",
+                         "slug":  "faster-shadow-mapper"
+                     },
+                     {
+                         "title":  "FerriteCore",
+                         "slug":  "ferrite-core"
+                     },
+                     {
+                         "title":  "Freelook (Perspective Mod)",
+                         "slug":  "freelook-oneconfig"
+                     },
+                     {
+                         "title":  "Fzzy Config",
+                         "slug":  "fzzy-config"
+                     },
+                     {
+                         "title":  "Gnetum",
+                         "slug":  "gnetum"
+                     },
+                     {
+                         "title":  "ImmediatelyFast",
+                         "slug":  "immediatelyfast"
+                     },
+                     {
+                         "title":  "Iris Shaders",
+                         "slug":  "iris"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite",
+                         "slug":  "itemphysic-lite"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite Config",
+                         "slug":  "itemphysicliteconfig"
+                     },
+                     {
+                         "title":  "Ixeris",
+                         "slug":  "ixeris"
+                     },
+                     {
+                         "title":  "LambdaBetterGrass",
+                         "slug":  "lambdabettergrass"
+                     },
+                     {
+                         "title":  "LambDynamicLights - Dynamic Lights",
+                         "slug":  "lambdynamiclights"
+                     },
+                     {
+                         "title":  "LibJF",
+                         "slug":  "libjf"
+                     },
+                     {
+                         "title":  "Lithium",
+                         "slug":  "lithium"
+                     },
+                     {
+                         "title":  "LootBeams (Fabric)",
+                         "slug":  "lootbeams-manorrahamim"
+                     },
+                     {
+                         "title":  "MidnightLib",
+                         "slug":  "midnightlib"
+                     },
+                     {
+                         "title":  "Mod Menu",
+                         "slug":  "modmenu"
+                     },
+                     {
+                         "title":  "ModernFix-mVUS",
+                         "slug":  "modernfix-mvus"
+                     },
+                     {
+                         "title":  "Mount Opacity",
+                         "slug":  "mountopacity"
+                     },
+                     {
+                         "title":  "Mouse Wheelie",
+                         "slug":  "mouse-wheelie"
+                     },
+                     {
+                         "title":  "NBT Autocomplete",
+                         "slug":  "nbt-autocomplete"
+                     },
+                     {
+                         "title":  "No Chat Restrictions",
+                         "slug":  "no-chat-restrictions"
+                     },
+                     {
+                         "title":  "Not Enough Crashes",
+                         "slug":  "notenoughcrashes"
+                     },
+                     {
+                         "title":  "Numerical Enchantments",
+                         "slug":  "numerical-enchantments"
+                     },
+                     {
+                         "title":  "Optimized Block Entities [OBE]",
+                         "slug":  "obe"
+                     },
+                     {
+                         "title":  "Overlay Tweaks",
+                         "slug":  "overlaytweaks"
+                     },
+                     {
+                         "title":  "Packed Packs",
+                         "slug":  "packed-packs"
+                     },
+                     {
+                         "title":  "Particle Core",
+                         "slug":  "particle-core"
+                     },
+                     {
+                         "title":  "quick pack",
+                         "slug":  "quick-pack"
+                     },
+                     {
+                         "title":  "Remember My Txt",
+                         "slug":  "remember-my-txt"
+                     },
+                     {
+                         "title":  "Render Tweaks",
+                         "slug":  "rendertweaks"
+                     },
+                     {
+                         "title":  "Resourceful Config",
+                         "slug":  "resourceful-config"
+                     },
+                     {
+                         "title":  "Respackopts",
+                         "slug":  "respackopts"
+                     },
+                     {
+                         "title":  "ScalableLux",
+                         "slug":  "scalablelux"
+                     },
+                     {
+                         "title":  "Sciophobia",
+                         "slug":  "sciophobia"
+                     },
+                     {
+                         "title":  "Scroll Tweaks",
+                         "slug":  "scrolltweaks"
+                     },
+                     {
+                         "title":  "Searchables",
+                         "slug":  "searchables"
+                     },
+                     {
+                         "title":  "Secure Skins",
+                         "slug":  "secureskins"
+                     },
+                     {
+                         "title":  "Shake Tweaks",
+                         "slug":  "shaketweaks"
+                     },
+                     {
+                         "title":  "Shield Statuses",
+                         "slug":  "shield-statuses"
+                     },
+                     {
+                         "title":  "Simple Nick Hider",
+                         "slug":  "simple-nick-hider"
+                     },
+                     {
+                         "title":  "Simple Voice Chat",
+                         "slug":  "simple-voice-chat"
+                     },
+                     {
+                         "title":  "Skyboxify",
+                         "slug":  "skyboxify"
+                     },
+                     {
+                         "title":  "Slipstream",
+                         "slug":  "slipstream"
+                     },
+                     {
+                         "title":  "Smooth Scrolling Refurbished",
+                         "slug":  "smooth-scrolling-refurbished"
+                     },
+                     {
+                         "title":  "Smooth Skies",
+                         "slug":  "smooth-skies"
+                     },
+                     {
+                         "title":  "Sodium",
+                         "slug":  "sodium"
+                     },
+                     {
+                         "title":  "Sodium Extra",
+                         "slug":  "sodium-extra"
+                     },
+                     {
+                         "title":  "Sodium Shadowy Path Blocks (SSPB)",
+                         "slug":  "sodium-shadowy-path-blocks"
+                     },
+                     {
+                         "title":  "spark",
+                         "slug":  "spark"
+                     },
+                     {
+                         "title":  "Status Effect Bars",
+                         "slug":  "status-effect-bars"
+                     },
+                     {
+                         "title":  "TCDCommons API",
+                         "slug":  "tcdcommons"
+                     },
+                     {
+                         "title":  "Text Placeholder API",
+                         "slug":  "placeholder-api"
+                     },
+                     {
+                         "title":  "Tooltip Scroll",
+                         "slug":  "tooltip-scroll"
+                     },
+                     {
+                         "title":  "ukulib",
+                         "slug":  "ukulib"
+                     },
+                     {
+                         "title":  "uku\u0027s Armor HUD",
+                         "slug":  "ukus-armor-hud"
+                     },
+                     {
+                         "title":  "UniLib",
+                         "slug":  "unilib"
+                     },
+                     {
+                         "title":  "Very Many Players (Fabric)",
+                         "slug":  "vmp-fabric"
+                     },
+                     {
+                         "title":  "WalksyLib",
+                         "slug":  "walksylib"
+                     },
+                     {
+                         "title":  "wWaypoints",
+                         "slug":  "wwaypoints"
+                     },
+                     {
+                         "title":  "Xaero\u0027s Minimap",
+                         "slug":  "xaeros-minimap"
+                     },
+                     {
+                         "title":  "Xaero\u0027s World Map",
+                         "slug":  "xaeros-world-map"
+                     },
+                     {
+                         "title":  "YetAnotherConfigLib (YACL)",
+                         "slug":  "yacl"
+                     },
+                     {
+                         "title":  "Zoomify (Zoom)",
+                         "slug":  "zoomify"
+                     }
+                 ],
+        "shaders":  [
+                        {
+                            "title":  "Complementary Shaders - Reimagined",
+                            "slug":  "complementary-reimagined"
+                        },
+                        {
+                            "title":  "Complementary Shaders - Unbound",
+                            "slug":  "complementary-unbound"
+                        },
+                        {
+                            "title":  "BSL Shaders",
+                            "slug":  "bsl-shaders"
+                        },
+                        {
+                            "title":  "MakeUp - Ultra Fast",
+                            "slug":  "makeup-ultra-fast-shaders"
+                        },
+                        {
+                            "title":  "Bliss Shaders",
+                            "slug":  "bliss-shader"
+                        },
+                        {
+                            "title":  "Mellow",
+                            "slug":  "mellow"
+                        },
+                        {
+                            "title":  "AstraLex Shaders",
+                            "slug":  "astralex"
+                        },
+                        {
+                            "title":  "Miniature Shader",
+                            "slug":  "miniature-shader"
+                        },
+                        {
+                            "title":  "I Like Vanilla",
+                            "slug":  "i-like-vanilla"
+                        },
+                        {
+                            "title":  "Noble Shaders",
+                            "slug":  "noble"
+                        },
+                        {
+                            "title":  "Bloop Shaders",
+                            "slug":  "bloop-shaders"
+                        },
+                        {
+                            "title":  "Clarity",
+                            "slug":  "clarityshader"
+                        },
+                        {
+                            "title":  "RedHat Shaders",
+                            "slug":  "redhat-shaders"
+                        },
+                        {
+                            "title":  "Pegasus Shaders",
+                            "slug":  "pegasus"
+                        },
+                        {
+                            "title":  "BVS - Best Vanilla Shader",
+                            "slug":  "bvs"
+                        },
+                        {
+                            "title":  "Just Colored Lighting",
+                            "slug":  "just-colored-lighting"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Vibrant Shaders",
+                            "slug":  "sildurs-vibrant-shaders"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Enhanced Default Shaders",
+                            "slug":  "sildurs-enhanced-default-shaders"
+                        },
+                        {
+                            "title":  "LIGHT Shaders",
+                            "slug":  "light-shaders"
+                        },
+                        {
+                            "title":  "Reverie",
+                            "slug":  "reverie_shader"
+                        },
+                        {
+                            "title":  "OPAL Shaders",
+                            "slug":  "opal-shaders"
+                        },
+                        {
+                            "title":  "Alpha Piscium",
+                            "slug":  "alpha-piscium"
+                        },
+                        {
+                            "title":  "TrueLightFX Lite",
+                            "slug":  "truelight-fx-lite"
+                        },
+                        {
+                            "title":  "PixelCraft Shaders",
+                            "slug":  "pixelcraft-shaders"
+                        },
+                        {
+                            "title":  "Aurora Fantasy",
+                            "slug":  "aurora-fantasy"
+                        },
+                        {
+                            "title":  "Vanilla Enhanced",
+                            "slug":  "vanilla_enhance"
+                        },
+                        {
+                            "title":  "Spooklementary",
+                            "slug":  "spooklementary"
+                        }
+                    ]
+    },
+    {
+        "id":  "Malvo_26_4",
+        "name":  "Malvo 26.4",
+        "version":  "1.2.9",
+        "minecraft":  "26.4.1",
+        "date":  "2026-12-29",
+        "malvo":  23,
+        "mods":  [
+                     {
+                         "title":  "[EMF] Entity Model Features",
+                         "slug":  "entity-model-features"
+                     },
+                     {
+                         "title":  "[ESF] Entity Sound Features",
+                         "slug":  "esf"
+                     },
+                     {
+                         "title":  "[ETF] Entity Texture Features",
+                         "slug":  "entitytexturefeatures"
+                     },
+                     {
+                         "title":  "3D Skin Layers",
+                         "slug":  "3dskinlayers"
+                     },
+                     {
+                         "title":  "Animatica Refabricated",
+                         "slug":  "animaticarefabricated"
+                     },
+                     {
+                         "title":  "AppleSkin",
+                         "slug":  "appleskin"
+                     },
+                     {
+                         "title":  "Architectury API",
+                         "slug":  "architectury-api"
+                     },
+                     {
+                         "title":  "Async Logger",
+                         "slug":  "asynclogger"
+                     },
+                     {
+                         "title":  "Better Night Vision",
+                         "slug":  "betternightvision"
+                     },
+                     {
+                         "title":  "Better Screens",
+                         "slug":  "better-screens"
+                     },
+                     {
+                         "title":  "Better Statistics Screen",
+                         "slug":  "better-stats"
+                     },
+                     {
+                         "title":  "Chat Block",
+                         "slug":  "chatblock"
+                     },
+                     {
+                         "title":  "Cloth Config API",
+                         "slug":  "cloth-config"
+                     },
+                     {
+                         "title":  "Collective",
+                         "slug":  "collective"
+                     },
+                     {
+                         "title":  "Concurrent Chunk Management Engine (Fabric)",
+                         "slug":  "c2me-fabric"
+                     },
+                     {
+                         "title":  "Confirm Disconnect",
+                         "slug":  "confirm-disconnect"
+                     },
+                     {
+                         "title":  "Confirm Reset Keys",
+                         "slug":  "confirmresetkeys"
+                     },
+                     {
+                         "title":  "Controlling",
+                         "slug":  "controlling"
+                     },
+                     {
+                         "title":  "Cubes Without Borders",
+                         "slug":  "cubes-without-borders"
+                     },
+                     {
+                         "title":  "Cull Fewer Leaves",
+                         "slug":  "cull-fewer-leaves"
+                     },
+                     {
+                         "title":  "Custom Block Highlight (Outline / Overlay)",
+                         "slug":  "custom-block-highlight"
+                     },
+                     {
+                         "title":  "Debugify",
+                         "slug":  "debugify"
+                     },
+                     {
+                         "title":  "Detail Armor Bar Reconstructed",
+                         "slug":  "detail-armor-bar-reconstructed"
+                     },
+                     {
+                         "title":  "Dropped Item Tweaks",
+                         "slug":  "droppeditemtweaks"
+                     },
+                     {
+                         "title":  "Dynamic FPS",
+                         "slug":  "dynamic-fps"
+                     },
+                     {
+                         "title":  "EclipseUI",
+                         "slug":  "eclipseui"
+                     },
+                     {
+                         "title":  "Effect Timer Plus",
+                         "slug":  "effecttimerplus"
+                     },
+                     {
+                         "title":  "Entity Culling",
+                         "slug":  "entityculling"
+                     },
+                     {
+                         "title":  "Fabric API",
+                         "slug":  "fabric-api"
+                     },
+                     {
+                         "title":  "Fabric Language Kotlin",
+                         "slug":  "fabric-language-kotlin"
+                     },
+                     {
+                         "title":  "Fast Server Pings",
+                         "slug":  "fastserverpings"
+                     },
+                     {
+                         "title":  "Faster Shadow Mapper [FSM]",
+                         "slug":  "faster-shadow-mapper"
+                     },
+                     {
+                         "title":  "FerriteCore",
+                         "slug":  "ferrite-core"
+                     },
+                     {
+                         "title":  "Freelook (Perspective Mod)",
+                         "slug":  "freelook-oneconfig"
+                     },
+                     {
+                         "title":  "Fzzy Config",
+                         "slug":  "fzzy-config"
+                     },
+                     {
+                         "title":  "Gnetum",
+                         "slug":  "gnetum"
+                     },
+                     {
+                         "title":  "ImmediatelyFast",
+                         "slug":  "immediatelyfast"
+                     },
+                     {
+                         "title":  "Iris Shaders",
+                         "slug":  "iris"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite",
+                         "slug":  "itemphysic-lite"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite Config",
+                         "slug":  "itemphysicliteconfig"
+                     },
+                     {
+                         "title":  "Ixeris",
+                         "slug":  "ixeris"
+                     },
+                     {
+                         "title":  "LambdaBetterGrass",
+                         "slug":  "lambdabettergrass"
+                     },
+                     {
+                         "title":  "LambDynamicLights - Dynamic Lights",
+                         "slug":  "lambdynamiclights"
+                     },
+                     {
+                         "title":  "LibJF",
+                         "slug":  "libjf"
+                     },
+                     {
+                         "title":  "Lithium",
+                         "slug":  "lithium"
+                     },
+                     {
+                         "title":  "LootBeams (Fabric)",
+                         "slug":  "lootbeams-manorrahamim"
+                     },
+                     {
+                         "title":  "MidnightLib",
+                         "slug":  "midnightlib"
+                     },
+                     {
+                         "title":  "Mod Menu",
+                         "slug":  "modmenu"
+                     },
+                     {
+                         "title":  "ModernFix-mVUS",
+                         "slug":  "modernfix-mvus"
+                     },
+                     {
+                         "title":  "Mount Opacity",
+                         "slug":  "mountopacity"
+                     },
+                     {
+                         "title":  "NBT Autocomplete",
+                         "slug":  "nbt-autocomplete"
+                     },
+                     {
+                         "title":  "No Chat Restrictions",
+                         "slug":  "no-chat-restrictions"
+                     },
+                     {
+                         "title":  "Not Enough Crashes",
+                         "slug":  "notenoughcrashes"
+                     },
+                     {
+                         "title":  "Numerical Enchantments",
+                         "slug":  "numerical-enchantments"
+                     },
+                     {
+                         "title":  "Optimized Block Entities [OBE]",
+                         "slug":  "obe"
+                     },
+                     {
+                         "title":  "Overlay Tweaks",
+                         "slug":  "overlaytweaks"
+                     },
+                     {
+                         "title":  "Packed Packs",
+                         "slug":  "packed-packs"
+                     },
+                     {
+                         "title":  "Particle Core",
+                         "slug":  "particle-core"
+                     },
+                     {
+                         "title":  "quick pack",
+                         "slug":  "quick-pack"
+                     },
+                     {
+                         "title":  "Remember My Txt",
+                         "slug":  "remember-my-txt"
+                     },
+                     {
+                         "title":  "Render Tweaks",
+                         "slug":  "rendertweaks"
+                     },
+                     {
+                         "title":  "Resourceful Config",
+                         "slug":  "resourceful-config"
+                     },
+                     {
+                         "title":  "Respackopts",
+                         "slug":  "respackopts"
+                     },
+                     {
+                         "title":  "ScalableLux",
+                         "slug":  "scalablelux"
+                     },
+                     {
+                         "title":  "Sciophobia",
+                         "slug":  "sciophobia"
+                     },
+                     {
+                         "title":  "Scroll Tweaks",
+                         "slug":  "scrolltweaks"
+                     },
+                     {
+                         "title":  "Searchables",
+                         "slug":  "searchables"
+                     },
+                     {
+                         "title":  "Secure Skins",
+                         "slug":  "secureskins"
+                     },
+                     {
+                         "title":  "Shake Tweaks",
+                         "slug":  "shaketweaks"
+                     },
+                     {
+                         "title":  "Shield Statuses",
+                         "slug":  "shield-statuses"
+                     },
+                     {
+                         "title":  "Simple Nick Hider",
+                         "slug":  "simple-nick-hider"
+                     },
+                     {
+                         "title":  "Simple Voice Chat",
+                         "slug":  "simple-voice-chat"
+                     },
+                     {
+                         "title":  "Skyboxify",
+                         "slug":  "skyboxify"
+                     },
+                     {
+                         "title":  "Slipstream",
+                         "slug":  "slipstream"
+                     },
+                     {
+                         "title":  "Smooth Scrolling Refurbished",
+                         "slug":  "smooth-scrolling-refurbished"
+                     },
+                     {
+                         "title":  "Smooth Skies",
+                         "slug":  "smooth-skies"
+                     },
+                     {
+                         "title":  "Sodium",
+                         "slug":  "sodium"
+                     },
+                     {
+                         "title":  "Sodium Extra",
+                         "slug":  "sodium-extra"
+                     },
+                     {
+                         "title":  "Sodium Shadowy Path Blocks (SSPB)",
+                         "slug":  "sodium-shadowy-path-blocks"
+                     },
+                     {
+                         "title":  "spark",
+                         "slug":  "spark"
+                     },
+                     {
+                         "title":  "Status Effect Bars",
+                         "slug":  "status-effect-bars"
+                     },
+                     {
+                         "title":  "TCDCommons API",
+                         "slug":  "tcdcommons"
+                     },
+                     {
+                         "title":  "Text Placeholder API",
+                         "slug":  "placeholder-api"
+                     },
+                     {
+                         "title":  "Tooltip Scroll",
+                         "slug":  "tooltip-scroll"
+                     },
+                     {
+                         "title":  "ukulib",
+                         "slug":  "ukulib"
+                     },
+                     {
+                         "title":  "uku\u0027s Armor HUD",
+                         "slug":  "ukus-armor-hud"
+                     },
+                     {
+                         "title":  "UniLib",
+                         "slug":  "unilib"
+                     },
+                     {
+                         "title":  "Very Many Players (Fabric)",
+                         "slug":  "vmp-fabric"
+                     },
+                     {
+                         "title":  "WalksyLib",
+                         "slug":  "walksylib"
+                     },
+                     {
+                         "title":  "wWaypoints",
+                         "slug":  "wwaypoints"
+                     },
+                     {
+                         "title":  "YetAnotherConfigLib (YACL)",
+                         "slug":  "yacl"
+                     },
+                     {
+                         "title":  "Zoomify (Zoom)",
+                         "slug":  "zoomify"
+                     }
+                 ],
+        "shaders":  [
+                        {
+                            "title":  "Complementary Shaders - Reimagined",
+                            "slug":  "complementary-reimagined"
+                        },
+                        {
+                            "title":  "Complementary Shaders - Unbound",
+                            "slug":  "complementary-unbound"
+                        },
+                        {
+                            "title":  "BSL Shaders",
+                            "slug":  "bsl-shaders"
+                        },
+                        {
+                            "title":  "MakeUp - Ultra Fast",
+                            "slug":  "makeup-ultra-fast-shaders"
+                        },
+                        {
+                            "title":  "Bliss Shaders",
+                            "slug":  "bliss-shader"
+                        },
+                        {
+                            "title":  "Mellow",
+                            "slug":  "mellow"
+                        },
+                        {
+                            "title":  "AstraLex Shaders",
+                            "slug":  "astralex"
+                        },
+                        {
+                            "title":  "Miniature Shader",
+                            "slug":  "miniature-shader"
+                        },
+                        {
+                            "title":  "I Like Vanilla",
+                            "slug":  "i-like-vanilla"
+                        },
+                        {
+                            "title":  "Noble Shaders",
+                            "slug":  "noble"
+                        },
+                        {
+                            "title":  "Bloop Shaders",
+                            "slug":  "bloop-shaders"
+                        },
+                        {
+                            "title":  "Clarity",
+                            "slug":  "clarityshader"
+                        },
+                        {
+                            "title":  "RedHat Shaders",
+                            "slug":  "redhat-shaders"
+                        },
+                        {
+                            "title":  "Pegasus Shaders",
+                            "slug":  "pegasus"
+                        },
+                        {
+                            "title":  "BVS - Best Vanilla Shader",
+                            "slug":  "bvs"
+                        },
+                        {
+                            "title":  "Just Colored Lighting",
+                            "slug":  "just-colored-lighting"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Vibrant Shaders",
+                            "slug":  "sildurs-vibrant-shaders"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Enhanced Default Shaders",
+                            "slug":  "sildurs-enhanced-default-shaders"
+                        },
+                        {
+                            "title":  "LIGHT Shaders",
+                            "slug":  "light-shaders"
+                        },
+                        {
+                            "title":  "Reverie",
+                            "slug":  "reverie_shader"
+                        },
+                        {
+                            "title":  "OPAL Shaders",
+                            "slug":  "opal-shaders"
+                        },
+                        {
+                            "title":  "Alpha Piscium",
+                            "slug":  "alpha-piscium"
+                        },
+                        {
+                            "title":  "TrueLightFX Lite",
+                            "slug":  "truelight-fx-lite"
+                        },
+                        {
+                            "title":  "PixelCraft Shaders",
+                            "slug":  "pixelcraft-shaders"
+                        },
+                        {
+                            "title":  "Aurora Fantasy",
+                            "slug":  "aurora-fantasy"
+                        },
+                        {
+                            "title":  "Vanilla Enhanced",
+                            "slug":  "vanilla_enhance"
+                        },
+                        {
+                            "title":  "Spooklementary",
+                            "slug":  "spooklementary"
+                        }
+                    ]
+    },
+    {
+        "id":  "Malvo_Pack",
+        "name":  "Malvo Pack",
+        "version":  "1.2.9",
+        "minecraft":  "26.3",
+        "date":  "2026-12-29",
+        "malvo":  23,
+        "mods":  [
+                     {
+                         "title":  "[EMF] Entity Model Features",
+                         "slug":  "entity-model-features"
+                     },
+                     {
+                         "title":  "[ESF] Entity Sound Features",
+                         "slug":  "esf"
+                     },
+                     {
+                         "title":  "[ETF] Entity Texture Features",
+                         "slug":  "entitytexturefeatures"
+                     },
+                     {
+                         "title":  "3D Skin Layers",
+                         "slug":  "3dskinlayers"
+                     },
+                     {
+                         "title":  "Animatica Refabricated",
+                         "slug":  "animaticarefabricated"
+                     },
+                     {
+                         "title":  "AppleSkin",
+                         "slug":  "appleskin"
+                     },
+                     {
+                         "title":  "Architectury API",
+                         "slug":  "architectury-api"
+                     },
+                     {
+                         "title":  "Async Logger",
+                         "slug":  "asynclogger"
+                     },
+                     {
+                         "title":  "Better Night Vision",
+                         "slug":  "betternightvision"
+                     },
+                     {
+                         "title":  "Better Screens",
+                         "slug":  "better-screens"
+                     },
+                     {
+                         "title":  "Better Statistics Screen",
+                         "slug":  "better-stats"
+                     },
+                     {
+                         "title":  "Chat Block",
+                         "slug":  "chatblock"
+                     },
+                     {
+                         "title":  "Cloth Config API",
+                         "slug":  "cloth-config"
+                     },
+                     {
+                         "title":  "Collective",
+                         "slug":  "collective"
+                     },
+                     {
+                         "title":  "Concurrent Chunk Management Engine (Fabric)",
+                         "slug":  "c2me-fabric"
+                     },
+                     {
+                         "title":  "Confirm Disconnect",
+                         "slug":  "confirm-disconnect"
+                     },
+                     {
+                         "title":  "Confirm Reset Keys",
+                         "slug":  "confirmresetkeys"
+                     },
+                     {
+                         "title":  "Controlling",
+                         "slug":  "controlling"
+                     },
+                     {
+                         "title":  "Cubes Without Borders",
+                         "slug":  "cubes-without-borders"
+                     },
+                     {
+                         "title":  "Cull Fewer Leaves",
+                         "slug":  "cull-fewer-leaves"
+                     },
+                     {
+                         "title":  "Custom Block Highlight (Outline / Overlay)",
+                         "slug":  "custom-block-highlight"
+                     },
+                     {
+                         "title":  "Debugify",
+                         "slug":  "debugify"
+                     },
+                     {
+                         "title":  "Detail Armor Bar Reconstructed",
+                         "slug":  "detail-armor-bar-reconstructed"
+                     },
+                     {
+                         "title":  "Dropped Item Tweaks",
+                         "slug":  "droppeditemtweaks"
+                     },
+                     {
+                         "title":  "Dynamic FPS",
+                         "slug":  "dynamic-fps"
+                     },
+                     {
+                         "title":  "EclipseUI",
+                         "slug":  "eclipseui"
+                     },
+                     {
+                         "title":  "Effect Timer Plus",
+                         "slug":  "effecttimerplus"
+                     },
+                     {
+                         "title":  "Entity Culling",
+                         "slug":  "entityculling"
+                     },
+                     {
+                         "title":  "Fabric API",
+                         "slug":  "fabric-api"
+                     },
+                     {
+                         "title":  "Fabric Language Kotlin",
+                         "slug":  "fabric-language-kotlin"
+                     },
+                     {
+                         "title":  "Fast Server Pings",
+                         "slug":  "fastserverpings"
+                     },
+                     {
+                         "title":  "Faster Shadow Mapper [FSM]",
+                         "slug":  "faster-shadow-mapper"
+                     },
+                     {
+                         "title":  "FerriteCore",
+                         "slug":  "ferrite-core"
+                     },
+                     {
+                         "title":  "Freelook (Perspective Mod)",
+                         "slug":  "freelook-oneconfig"
+                     },
+                     {
+                         "title":  "Fzzy Config",
+                         "slug":  "fzzy-config"
+                     },
+                     {
+                         "title":  "Gnetum",
+                         "slug":  "gnetum"
+                     },
+                     {
+                         "title":  "ImmediatelyFast",
+                         "slug":  "immediatelyfast"
+                     },
+                     {
+                         "title":  "Iris Shaders",
+                         "slug":  "iris"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite",
+                         "slug":  "itemphysic-lite"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite Config",
+                         "slug":  "itemphysicliteconfig"
+                     },
+                     {
+                         "title":  "Ixeris",
+                         "slug":  "ixeris"
+                     },
+                     {
+                         "title":  "LambdaBetterGrass",
+                         "slug":  "lambdabettergrass"
+                     },
+                     {
+                         "title":  "LambDynamicLights - Dynamic Lights",
+                         "slug":  "lambdynamiclights"
+                     },
+                     {
+                         "title":  "LibJF",
+                         "slug":  "libjf"
+                     },
+                     {
+                         "title":  "Lithium",
+                         "slug":  "lithium"
+                     },
+                     {
+                         "title":  "LootBeams (Fabric)",
+                         "slug":  "lootbeams-manorrahamim"
+                     },
+                     {
+                         "title":  "MidnightLib",
+                         "slug":  "midnightlib"
+                     },
+                     {
+                         "title":  "Mod Menu",
+                         "slug":  "modmenu"
+                     },
+                     {
+                         "title":  "ModernFix-mVUS",
+                         "slug":  "modernfix-mvus"
+                     },
+                     {
+                         "title":  "Mount Opacity",
+                         "slug":  "mountopacity"
+                     },
+                     {
+                         "title":  "Mouse Wheelie",
+                         "slug":  "mouse-wheelie"
+                     },
+                     {
+                         "title":  "NBT Autocomplete",
+                         "slug":  "nbt-autocomplete"
+                     },
+                     {
+                         "title":  "No Chat Restrictions",
+                         "slug":  "no-chat-restrictions"
+                     },
+                     {
+                         "title":  "Not Enough Crashes",
+                         "slug":  "notenoughcrashes"
+                     },
+                     {
+                         "title":  "Numerical Enchantments",
+                         "slug":  "numerical-enchantments"
+                     },
+                     {
+                         "title":  "Optimized Block Entities [OBE]",
+                         "slug":  "obe"
+                     },
+                     {
+                         "title":  "Overlay Tweaks",
+                         "slug":  "overlaytweaks"
+                     },
+                     {
+                         "title":  "Packed Packs",
+                         "slug":  "packed-packs"
+                     },
+                     {
+                         "title":  "Particle Core",
+                         "slug":  "particle-core"
+                     },
+                     {
+                         "title":  "quick pack",
+                         "slug":  "quick-pack"
+                     },
+                     {
+                         "title":  "Remember My Txt",
+                         "slug":  "remember-my-txt"
+                     },
+                     {
+                         "title":  "Render Tweaks",
+                         "slug":  "rendertweaks"
+                     },
+                     {
+                         "title":  "Resourceful Config",
+                         "slug":  "resourceful-config"
+                     },
+                     {
+                         "title":  "Respackopts",
+                         "slug":  "respackopts"
+                     },
+                     {
+                         "title":  "ScalableLux",
+                         "slug":  "scalablelux"
+                     },
+                     {
+                         "title":  "Sciophobia",
+                         "slug":  "sciophobia"
+                     },
+                     {
+                         "title":  "Scroll Tweaks",
+                         "slug":  "scrolltweaks"
+                     },
+                     {
+                         "title":  "Searchables",
+                         "slug":  "searchables"
+                     },
+                     {
+                         "title":  "Secure Skins",
+                         "slug":  "secureskins"
+                     },
+                     {
+                         "title":  "Shake Tweaks",
+                         "slug":  "shaketweaks"
+                     },
+                     {
+                         "title":  "Shield Statuses",
+                         "slug":  "shield-statuses"
+                     },
+                     {
+                         "title":  "Simple Nick Hider",
+                         "slug":  "simple-nick-hider"
+                     },
+                     {
+                         "title":  "Simple Voice Chat",
+                         "slug":  "simple-voice-chat"
+                     },
+                     {
+                         "title":  "Skyboxify",
+                         "slug":  "skyboxify"
+                     },
+                     {
+                         "title":  "Slipstream",
+                         "slug":  "slipstream"
+                     },
+                     {
+                         "title":  "Smooth Scrolling Refurbished",
+                         "slug":  "smooth-scrolling-refurbished"
+                     },
+                     {
+                         "title":  "Smooth Skies",
+                         "slug":  "smooth-skies"
+                     },
+                     {
+                         "title":  "Sodium",
+                         "slug":  "sodium"
+                     },
+                     {
+                         "title":  "Sodium Extra",
+                         "slug":  "sodium-extra"
+                     },
+                     {
+                         "title":  "Sodium Shadowy Path Blocks (SSPB)",
+                         "slug":  "sodium-shadowy-path-blocks"
+                     },
+                     {
+                         "title":  "spark",
+                         "slug":  "spark"
+                     },
+                     {
+                         "title":  "Status Effect Bars",
+                         "slug":  "status-effect-bars"
+                     },
+                     {
+                         "title":  "TCDCommons API",
+                         "slug":  "tcdcommons"
+                     },
+                     {
+                         "title":  "Text Placeholder API",
+                         "slug":  "placeholder-api"
+                     },
+                     {
+                         "title":  "Tooltip Scroll",
+                         "slug":  "tooltip-scroll"
+                     },
+                     {
+                         "title":  "ukulib",
+                         "slug":  "ukulib"
+                     },
+                     {
+                         "title":  "uku\u0027s Armor HUD",
+                         "slug":  "ukus-armor-hud"
+                     },
+                     {
+                         "title":  "UniLib",
+                         "slug":  "unilib"
+                     },
+                     {
+                         "title":  "Very Many Players (Fabric)",
+                         "slug":  "vmp-fabric"
+                     },
+                     {
+                         "title":  "WalksyLib",
+                         "slug":  "walksylib"
+                     },
+                     {
+                         "title":  "wWaypoints",
+                         "slug":  "wwaypoints"
+                     },
+                     {
+                         "title":  "Xaero\u0027s Minimap",
+                         "slug":  "xaeros-minimap"
+                     },
+                     {
+                         "title":  "Xaero\u0027s World Map",
+                         "slug":  "xaeros-world-map"
+                     },
+                     {
+                         "title":  "YetAnotherConfigLib (YACL)",
+                         "slug":  "yacl"
+                     },
+                     {
+                         "title":  "Zoomify (Zoom)",
+                         "slug":  "zoomify"
+                     }
+                 ],
+        "shaders":  [
+                        {
+                            "title":  "Complementary Shaders - Reimagined",
+                            "slug":  "complementary-reimagined"
+                        },
+                        {
+                            "title":  "Complementary Shaders - Unbound",
+                            "slug":  "complementary-unbound"
+                        },
+                        {
+                            "title":  "BSL Shaders",
+                            "slug":  "bsl-shaders"
+                        },
+                        {
+                            "title":  "MakeUp - Ultra Fast",
+                            "slug":  "makeup-ultra-fast-shaders"
+                        },
+                        {
+                            "title":  "Bliss Shaders",
+                            "slug":  "bliss-shader"
+                        },
+                        {
+                            "title":  "Mellow",
+                            "slug":  "mellow"
+                        },
+                        {
+                            "title":  "AstraLex Shaders",
+                            "slug":  "astralex"
+                        },
+                        {
+                            "title":  "Miniature Shader",
+                            "slug":  "miniature-shader"
+                        },
+                        {
+                            "title":  "I Like Vanilla",
+                            "slug":  "i-like-vanilla"
+                        },
+                        {
+                            "title":  "Noble Shaders",
+                            "slug":  "noble"
+                        },
+                        {
+                            "title":  "Bloop Shaders",
+                            "slug":  "bloop-shaders"
+                        },
+                        {
+                            "title":  "Clarity",
+                            "slug":  "clarityshader"
+                        },
+                        {
+                            "title":  "RedHat Shaders",
+                            "slug":  "redhat-shaders"
+                        },
+                        {
+                            "title":  "Pegasus Shaders",
+                            "slug":  "pegasus"
+                        },
+                        {
+                            "title":  "BVS - Best Vanilla Shader",
+                            "slug":  "bvs"
+                        },
+                        {
+                            "title":  "Just Colored Lighting",
+                            "slug":  "just-colored-lighting"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Vibrant Shaders",
+                            "slug":  "sildurs-vibrant-shaders"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Enhanced Default Shaders",
+                            "slug":  "sildurs-enhanced-default-shaders"
+                        },
+                        {
+                            "title":  "LIGHT Shaders",
+                            "slug":  "light-shaders"
+                        },
+                        {
+                            "title":  "Reverie",
+                            "slug":  "reverie_shader"
+                        },
+                        {
+                            "title":  "OPAL Shaders",
+                            "slug":  "opal-shaders"
+                        },
+                        {
+                            "title":  "Alpha Piscium",
+                            "slug":  "alpha-piscium"
+                        },
+                        {
+                            "title":  "TrueLightFX Lite",
+                            "slug":  "truelight-fx-lite"
+                        },
+                        {
+                            "title":  "PixelCraft Shaders",
+                            "slug":  "pixelcraft-shaders"
+                        },
+                        {
+                            "title":  "Aurora Fantasy",
+                            "slug":  "aurora-fantasy"
+                        },
+                        {
+                            "title":  "Vanilla Enhanced",
+                            "slug":  "vanilla_enhance"
+                        },
+                        {
+                            "title":  "Spooklementary",
+                            "slug":  "spooklementary"
+                        }
+                    ]
+    },
+    {
+        "id":  "Malvo_26_4",
+        "name":  "Malvo 26.4",
+        "version":  "1.2.9",
+        "minecraft":  "26.4.1",
+        "date":  "2026-12-29",
+        "malvo":  23,
+        "mods":  [
+                     {
+                         "title":  "[EMF] Entity Model Features",
+                         "slug":  "entity-model-features"
+                     },
+                     {
+                         "title":  "[ESF] Entity Sound Features",
+                         "slug":  "esf"
+                     },
+                     {
+                         "title":  "[ETF] Entity Texture Features",
+                         "slug":  "entitytexturefeatures"
+                     },
+                     {
+                         "title":  "3D Skin Layers",
+                         "slug":  "3dskinlayers"
+                     },
+                     {
+                         "title":  "Animatica Refabricated",
+                         "slug":  "animaticarefabricated"
+                     },
+                     {
+                         "title":  "AppleSkin",
+                         "slug":  "appleskin"
+                     },
+                     {
+                         "title":  "Architectury API",
+                         "slug":  "architectury-api"
+                     },
+                     {
+                         "title":  "Async Logger",
+                         "slug":  "asynclogger"
+                     },
+                     {
+                         "title":  "Better Night Vision",
+                         "slug":  "betternightvision"
+                     },
+                     {
+                         "title":  "Better Screens",
+                         "slug":  "better-screens"
+                     },
+                     {
+                         "title":  "Better Statistics Screen",
+                         "slug":  "better-stats"
+                     },
+                     {
+                         "title":  "Chat Block",
+                         "slug":  "chatblock"
+                     },
+                     {
+                         "title":  "Cloth Config API",
+                         "slug":  "cloth-config"
+                     },
+                     {
+                         "title":  "Collective",
+                         "slug":  "collective"
+                     },
+                     {
+                         "title":  "Concurrent Chunk Management Engine (Fabric)",
+                         "slug":  "c2me-fabric"
+                     },
+                     {
+                         "title":  "Confirm Disconnect",
+                         "slug":  "confirm-disconnect"
+                     },
+                     {
+                         "title":  "Confirm Reset Keys",
+                         "slug":  "confirmresetkeys"
+                     },
+                     {
+                         "title":  "Controlling",
+                         "slug":  "controlling"
+                     },
+                     {
+                         "title":  "Cubes Without Borders",
+                         "slug":  "cubes-without-borders"
+                     },
+                     {
+                         "title":  "Cull Fewer Leaves",
+                         "slug":  "cull-fewer-leaves"
+                     },
+                     {
+                         "title":  "Custom Block Highlight (Outline / Overlay)",
+                         "slug":  "custom-block-highlight"
+                     },
+                     {
+                         "title":  "Debugify",
+                         "slug":  "debugify"
+                     },
+                     {
+                         "title":  "Detail Armor Bar Reconstructed",
+                         "slug":  "detail-armor-bar-reconstructed"
+                     },
+                     {
+                         "title":  "Dropped Item Tweaks",
+                         "slug":  "droppeditemtweaks"
+                     },
+                     {
+                         "title":  "Dynamic FPS",
+                         "slug":  "dynamic-fps"
+                     },
+                     {
+                         "title":  "EclipseUI",
+                         "slug":  "eclipseui"
+                     },
+                     {
+                         "title":  "Effect Timer Plus",
+                         "slug":  "effecttimerplus"
+                     },
+                     {
+                         "title":  "Entity Culling",
+                         "slug":  "entityculling"
+                     },
+                     {
+                         "title":  "Fabric API",
+                         "slug":  "fabric-api"
+                     },
+                     {
+                         "title":  "Fabric Language Kotlin",
+                         "slug":  "fabric-language-kotlin"
+                     },
+                     {
+                         "title":  "Fast Server Pings",
+                         "slug":  "fastserverpings"
+                     },
+                     {
+                         "title":  "Faster Shadow Mapper [FSM]",
+                         "slug":  "faster-shadow-mapper"
+                     },
+                     {
+                         "title":  "FerriteCore",
+                         "slug":  "ferrite-core"
+                     },
+                     {
+                         "title":  "Freelook (Perspective Mod)",
+                         "slug":  "freelook-oneconfig"
+                     },
+                     {
+                         "title":  "Fzzy Config",
+                         "slug":  "fzzy-config"
+                     },
+                     {
+                         "title":  "Gnetum",
+                         "slug":  "gnetum"
+                     },
+                     {
+                         "title":  "ImmediatelyFast",
+                         "slug":  "immediatelyfast"
+                     },
+                     {
+                         "title":  "Iris Shaders",
+                         "slug":  "iris"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite",
+                         "slug":  "itemphysic-lite"
+                     },
+                     {
+                         "title":  "ItemPhysic Lite Config",
+                         "slug":  "itemphysicliteconfig"
+                     },
+                     {
+                         "title":  "Ixeris",
+                         "slug":  "ixeris"
+                     },
+                     {
+                         "title":  "LambdaBetterGrass",
+                         "slug":  "lambdabettergrass"
+                     },
+                     {
+                         "title":  "LambDynamicLights - Dynamic Lights",
+                         "slug":  "lambdynamiclights"
+                     },
+                     {
+                         "title":  "LibJF",
+                         "slug":  "libjf"
+                     },
+                     {
+                         "title":  "Lithium",
+                         "slug":  "lithium"
+                     },
+                     {
+                         "title":  "LootBeams (Fabric)",
+                         "slug":  "lootbeams-manorrahamim"
+                     },
+                     {
+                         "title":  "MidnightLib",
+                         "slug":  "midnightlib"
+                     },
+                     {
+                         "title":  "Mod Menu",
+                         "slug":  "modmenu"
+                     },
+                     {
+                         "title":  "ModernFix-mVUS",
+                         "slug":  "modernfix-mvus"
+                     },
+                     {
+                         "title":  "Mount Opacity",
+                         "slug":  "mountopacity"
+                     },
+                     {
+                         "title":  "NBT Autocomplete",
+                         "slug":  "nbt-autocomplete"
+                     },
+                     {
+                         "title":  "No Chat Restrictions",
+                         "slug":  "no-chat-restrictions"
+                     },
+                     {
+                         "title":  "Not Enough Crashes",
+                         "slug":  "notenoughcrashes"
+                     },
+                     {
+                         "title":  "Numerical Enchantments",
+                         "slug":  "numerical-enchantments"
+                     },
+                     {
+                         "title":  "Optimized Block Entities [OBE]",
+                         "slug":  "obe"
+                     },
+                     {
+                         "title":  "Overlay Tweaks",
+                         "slug":  "overlaytweaks"
+                     },
+                     {
+                         "title":  "Packed Packs",
+                         "slug":  "packed-packs"
+                     },
+                     {
+                         "title":  "Particle Core",
+                         "slug":  "particle-core"
+                     },
+                     {
+                         "title":  "quick pack",
+                         "slug":  "quick-pack"
+                     },
+                     {
+                         "title":  "Remember My Txt",
+                         "slug":  "remember-my-txt"
+                     },
+                     {
+                         "title":  "Render Tweaks",
+                         "slug":  "rendertweaks"
+                     },
+                     {
+                         "title":  "Resourceful Config",
+                         "slug":  "resourceful-config"
+                     },
+                     {
+                         "title":  "Respackopts",
+                         "slug":  "respackopts"
+                     },
+                     {
+                         "title":  "ScalableLux",
+                         "slug":  "scalablelux"
+                     },
+                     {
+                         "title":  "Sciophobia",
+                         "slug":  "sciophobia"
+                     },
+                     {
+                         "title":  "Scroll Tweaks",
+                         "slug":  "scrolltweaks"
+                     },
+                     {
+                         "title":  "Searchables",
+                         "slug":  "searchables"
+                     },
+                     {
+                         "title":  "Secure Skins",
+                         "slug":  "secureskins"
+                     },
+                     {
+                         "title":  "Shake Tweaks",
+                         "slug":  "shaketweaks"
+                     },
+                     {
+                         "title":  "Shield Statuses",
+                         "slug":  "shield-statuses"
+                     },
+                     {
+                         "title":  "Simple Nick Hider",
+                         "slug":  "simple-nick-hider"
+                     },
+                     {
+                         "title":  "Simple Voice Chat",
+                         "slug":  "simple-voice-chat"
+                     },
+                     {
+                         "title":  "Skyboxify",
+                         "slug":  "skyboxify"
+                     },
+                     {
+                         "title":  "Slipstream",
+                         "slug":  "slipstream"
+                     },
+                     {
+                         "title":  "Smooth Scrolling Refurbished",
+                         "slug":  "smooth-scrolling-refurbished"
+                     },
+                     {
+                         "title":  "Smooth Skies",
+                         "slug":  "smooth-skies"
+                     },
+                     {
+                         "title":  "Sodium",
+                         "slug":  "sodium"
+                     },
+                     {
+                         "title":  "Sodium Extra",
+                         "slug":  "sodium-extra"
+                     },
+                     {
+                         "title":  "Sodium Shadowy Path Blocks (SSPB)",
+                         "slug":  "sodium-shadowy-path-blocks"
+                     },
+                     {
+                         "title":  "spark",
+                         "slug":  "spark"
+                     },
+                     {
+                         "title":  "Status Effect Bars",
+                         "slug":  "status-effect-bars"
+                     },
+                     {
+                         "title":  "TCDCommons API",
+                         "slug":  "tcdcommons"
+                     },
+                     {
+                         "title":  "Text Placeholder API",
+                         "slug":  "placeholder-api"
+                     },
+                     {
+                         "title":  "Tooltip Scroll",
+                         "slug":  "tooltip-scroll"
+                     },
+                     {
+                         "title":  "ukulib",
+                         "slug":  "ukulib"
+                     },
+                     {
+                         "title":  "uku\u0027s Armor HUD",
+                         "slug":  "ukus-armor-hud"
+                     },
+                     {
+                         "title":  "UniLib",
+                         "slug":  "unilib"
+                     },
+                     {
+                         "title":  "Very Many Players (Fabric)",
+                         "slug":  "vmp-fabric"
+                     },
+                     {
+                         "title":  "WalksyLib",
+                         "slug":  "walksylib"
+                     },
+                     {
+                         "title":  "wWaypoints",
+                         "slug":  "wwaypoints"
+                     },
+                     {
+                         "title":  "YetAnotherConfigLib (YACL)",
+                         "slug":  "yacl"
+                     },
+                     {
+                         "title":  "Zoomify (Zoom)",
+                         "slug":  "zoomify"
+                     }
+                 ],
+        "shaders":  [
+                        {
+                            "title":  "Complementary Shaders - Reimagined",
+                            "slug":  "complementary-reimagined"
+                        },
+                        {
+                            "title":  "Complementary Shaders - Unbound",
+                            "slug":  "complementary-unbound"
+                        },
+                        {
+                            "title":  "BSL Shaders",
+                            "slug":  "bsl-shaders"
+                        },
+                        {
+                            "title":  "MakeUp - Ultra Fast",
+                            "slug":  "makeup-ultra-fast-shaders"
+                        },
+                        {
+                            "title":  "Bliss Shaders",
+                            "slug":  "bliss-shader"
+                        },
+                        {
+                            "title":  "Mellow",
+                            "slug":  "mellow"
+                        },
+                        {
+                            "title":  "AstraLex Shaders",
+                            "slug":  "astralex"
+                        },
+                        {
+                            "title":  "Miniature Shader",
+                            "slug":  "miniature-shader"
+                        },
+                        {
+                            "title":  "I Like Vanilla",
+                            "slug":  "i-like-vanilla"
+                        },
+                        {
+                            "title":  "Noble Shaders",
+                            "slug":  "noble"
+                        },
+                        {
+                            "title":  "Bloop Shaders",
+                            "slug":  "bloop-shaders"
+                        },
+                        {
+                            "title":  "Clarity",
+                            "slug":  "clarityshader"
+                        },
+                        {
+                            "title":  "RedHat Shaders",
+                            "slug":  "redhat-shaders"
+                        },
+                        {
+                            "title":  "Pegasus Shaders",
+                            "slug":  "pegasus"
+                        },
+                        {
+                            "title":  "BVS - Best Vanilla Shader",
+                            "slug":  "bvs"
+                        },
+                        {
+                            "title":  "Just Colored Lighting",
+                            "slug":  "just-colored-lighting"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Vibrant Shaders",
+                            "slug":  "sildurs-vibrant-shaders"
+                        },
+                        {
+                            "title":  "Sildur\u0027s Enhanced Default Shaders",
+                            "slug":  "sildurs-enhanced-default-shaders"
+                        },
+                        {
+                            "title":  "LIGHT Shaders",
+                            "slug":  "light-shaders"
+                        },
+                        {
+                            "title":  "Reverie",
+                            "slug":  "reverie_shader"
+                        },
+                        {
+                            "title":  "OPAL Shaders",
+                            "slug":  "opal-shaders"
+                        },
+                        {
+                            "title":  "Alpha Piscium",
+                            "slug":  "alpha-piscium"
+                        },
+                        {
+                            "title":  "TrueLightFX Lite",
+                            "slug":  "truelight-fx-lite"
+                        },
+                        {
+                            "title":  "PixelCraft Shaders",
+                            "slug":  "pixelcraft-shaders"
+                        },
+                        {
+                            "title":  "Aurora Fantasy",
+                            "slug":  "aurora-fantasy"
+                        },
+                        {
+                            "title":  "Vanilla Enhanced",
+                            "slug":  "vanilla_enhance"
+                        },
+                        {
+                            "title":  "Spooklementary",
+                            "slug":  "spooklementary"
+                        }
+                    ]
+    }
+]

@@ -191,6 +191,15 @@
   .pack .new { font-family: var(--body); font-size: .78rem; font-weight: 700; color: #120700; background: var(--orange); padding: 2px 7px; border-radius: 3px; margin-left: 8px; vertical-align: 4px; }
   .pack p { margin-top: 8px; font-size: .95rem; color: var(--text-2); }
   .mods-h { margin-top: 80px; font-size: 1.75rem; }
+  .packmods .entry summary { grid-template-columns: 1fr auto 22px; }
+  .packmods .entry .pm-meta { font-size: .85rem; color: var(--text-2); font-weight: 500; }
+  .pm-group { padding: 0 0 18px; }
+  .pm-group h4 { margin: 14px 0 8px; font-family: var(--body); font-size: .8rem; font-weight: 700; color: var(--ember); letter-spacing: .02em; }
+  .packmods .entry .pm-list { columns: 3 200px; column-gap: 28px; margin: 0; padding: 0; list-style: none; }
+  .packmods .entry .pm-list li { break-inside: avoid; padding: 3px 0; margin: 0; font-size: .9rem; }
+  .packmods .entry .pm-list li::before { content: none; }
+  .pm-list a { color: var(--text-2); text-decoration: none; }
+  .pm-list a:hover { color: var(--text); text-decoration: underline; }
   .mods-sub { color: var(--text-2); margin-top: 8px; max-width: 64ch; }
   .mods { columns: 3 260px; column-gap: 40px; margin: 28px 0 0; padding: 0; list-style: none; }
   .mods li { break-inside: avoid; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .95rem; color: var(--text-2); line-height: 1.45; }
@@ -377,7 +386,7 @@
       <div class="packs">
         <article class="pack main">
           <div class="thumb" style="background-image: url(assets/scene/summer-dusk-near.png), url(assets/scene/summer-dusk-mid.png), url(assets/scene/summer-dusk-far.png), url(assets/scene/summer-dusk-sky.png)" aria-hidden="true"></div>
-          <div class="body"><span class="ver">Minecraft 26.3</span><h3>Malvo Pack</h3><p>Główna paczka. Shadery Complementary Reimagined, BSL i MakeUp Ultra Fast, Sodium z Iris i około stu modów, które ułatwiają grę.</p></div>
+          <div class="body"><span class="ver">Minecraft 26.3</span><h3>Malvo Pack</h3><p>Główna paczka. Sodium z Iris, kilkadziesiąt shaderów (m.in. Complementary, BSL i Bliss), minimapa Xaero i około stu modów, które ułatwiają grę.</p></div>
         </article>
         <article class="pack">
           <div class="thumb" style="background-image: url(assets/scene/autumn-day-near.png), url(assets/scene/autumn-day-mid.png), url(assets/scene/autumn-day-far.png), url(assets/scene/autumn-day-sky.png)" aria-hidden="true"></div>
@@ -387,6 +396,12 @@
           <div class="thumb" style="background-image: url(assets/scene/winter-dusk-near.png), url(assets/scene/winter-dusk-mid.png), url(assets/scene/winter-dusk-far.png), url(assets/scene/winter-dusk-sky.png)" aria-hidden="true"></div>
           <div class="body"><span class="ver">Minecraft 1.21.11</span><h3>Malvo 1.21.11</h3><p>Dla serwerów, które zostały na 1.21. Te same mody Malvo i nakładka.</p></div>
         </article>
+      </div>
+
+      <div id="packMods" class="packmods" hidden>
+        <h3 class="mods-h">Co jest w paczkach</h3>
+        <p class="mods-sub">Pełna lista modów i shaderów w aktualnych wersjach paczek, prosto z ostatniego buildu.</p>
+        <div id="packModsList"></div>
       </div>
 
       <h3 class="mods-h">Mody Malvo</h3>
@@ -554,6 +569,35 @@
       ;(e.items || []).forEach(function (x) { var li = document.createElement('li'); li.textContent = x; ul.appendChild(li) })
       d.appendChild(ul); box.appendChild(d)
     })
+  }).catch(function () {})
+
+  // Co jest w paczkach: packs.json z build-overlay (wersje i listy modów)
+  fetch('packs.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : Promise.reject() }).then(function (packs) {
+    if (!Array.isArray(packs) || !packs.length) return
+    var box = $('#packModsList'); box.innerHTML = ''
+    packs.forEach(function (p, i) {
+      var d = document.createElement('details'); d.className = 'entry'; if (i === 0) d.open = true
+      var s = document.createElement('summary')
+      var t = document.createElement('span'); t.className = 't'; t.textContent = p.name
+      var v = document.createElement('small'); v.textContent = 'v' + p.version; t.appendChild(v); s.appendChild(t)
+      var m = document.createElement('span'); m.className = 'pm-meta'
+      m.textContent = 'Minecraft ' + p.minecraft + ' · ' + (p.mods || []).length + ' modów · ' + (p.malvo || 0) + ' Malvo · ' + (p.shaders || []).length + ' shaderów'
+      s.appendChild(m); s.insertAdjacentHTML('beforeend', CHEV); d.appendChild(s)
+      ;[['Mody', p.mods || []], ['Shadery', p.shaders || []]].forEach(function (g) {
+        if (!g[1].length) return
+        var wrap = document.createElement('div'); wrap.className = 'pm-group'
+        var h = document.createElement('h4'); h.textContent = g[0]; wrap.appendChild(h)
+        var ul = document.createElement('ul'); ul.className = 'pm-list'
+        g[1].forEach(function (x) {
+          var li = document.createElement('li'), a = document.createElement('a')
+          a.textContent = x.title; a.href = 'https://modrinth.com/project/' + x.slug; a.target = '_blank'; a.rel = 'noopener'
+          li.appendChild(a); ul.appendChild(li)
+        })
+        wrap.appendChild(ul); d.appendChild(wrap)
+      })
+      box.appendChild(d)
+    })
+    $('#packMods').hidden = false
   }).catch(function () {})
 
   // Dolina: warstwy przesuwają się za kursorem
