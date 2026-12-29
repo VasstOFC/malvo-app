@@ -1,5 +1,48 @@
 [
     {
+        "version":  "1.2.0",
+        "date":  "2026-12-26",
+        "title":  "Wydajność, ekran awarii i znajomi",
+        "tag":  "Nowa wersja",
+        "items":  [
+                      "Naprawione wysypywanie się gry 26.x (np. przy wejściu na serwer z paczką zasobów): launcher przekazuje Javie ustawienia, których wymaga Minecraft, m.in. większy zapas stosu dla sterowników grafiki i nakładek",
+                      "Strona instancji ma osobne zakładki Paczki zasobów i Shadery: widać, co jest włączone w grze, można dodać plik .zip, usunąć albo przejść do Odkrywaj",
+                      "Pamięć dla gry dobierana do komputera (ok. 1/3 RAM, od 3 do 8 GB). Własną ilość ustawisz po wyłączeniu przełącznika w Ustawieniach",
+                      "Paczki Malvo przechodzą jednorazowo z Vulkana na domyślny silnik grafiki, bo Minecraft opisuje Vulkana jako eksperymentalny. Kto chce Vulkana, włączy go z powrotem w ustawieniach grafiki i launcher już go nie zmieni",
+                      "Odkrywaj rozpoznaje mody z paczek i dodane ręcznie, więc zainstalowane mody, np. Iris, nie mają już przycisku Instaluj",
+                      "Podgląd moda w Odkrywaj otwiera się pod paskiem górnym zamiast na nim",
+                      "Mody odinstalujesz prosto z Odkrywaj, razem z zależnościami, których nie używa już żaden inny mod",
+                      "Odkrywaj rozpoznaje zainstalowane shadery i paczki zasobów, także te z paczki, i pozwala je odinstalować",
+                      "Zmiana nazwy instancji: ołówek obok nazwy albo „Zmień nazwę” w menu Biblioteki",
+                      "Edytor ikon: galeria bloków i teł, własne tło, własne logo na tle albo na całą ikonę",
+                      "Wygenerowane bloki są prawdziwymi sześcianami z teksturą 16×16, bez spłaszczenia",
+                      "Panel Wydajność w instancji: silnik grafiki (Domyślny, OpenGL, Vulkan) i profile Wydajność, Zrównoważony, Jakość dobrane do komputera. Java i argumenty JVM schowane w Zaawansowanych",
+                      "Nowe instancje dostają przy pierwszym uruchomieniu profil grafiki pasujący do komputera (do zmiany albo wyłączenia w Ustawieniach)",
+                      "Ekran awarii mówi po polsku, co się stało, pokazuje nakładki (Overwolf, Medal, OBS, Discord…), wysyła log na mclo.gs i pozwala od razu spróbować na OpenGL",
+                      "Launcher używa własnej Javy w odpowiedniej wersji i sam ją pobiera, systemowa Java tylko gdy ją wybierzesz",
+                      "Edytor ikon także w kreatorze nowej instancji",
+                      "Profil grafiki ustawia limit FPS równy odświeżaniu monitora",
+                      "Naprawione budowanie launchera na Windowsie po zmianach w Rust 2024",
+                      "Odkrywaj ma zakładkę Datapacki (instalacja do wybranego świata) i zestawy na jedno kliknięcie: Więcej shaderów, Wydajność, QoL do budowania",
+                      "Shadery i paczki zasobów zainstalowane z Odkrywaj od razu pokazują się jako zainstalowane i można je stamtąd odinstalować",
+                      "Odłączoną paczkę Malvo można zsynchronizować: launcher instaluje ją od nowa i łączy z powrotem, a dodane mody odkłada do folderu „mods (przed synchronizacją)”"
+                  ]
+    },
+    {
+        "version":  "1.2.0",
+        "date":  "2026-12-26",
+        "title":  "Malvo Pack 1.2.9",
+        "tag":  "Paczka",
+        "items":  [
+                      "Malvo Menu 2.8.0: obsługa serwerów z API Lunar Client (Apollo), 26.4.1 łączy się z serwerami 26.4, przewijanie piosenki na karcie muzyki, główki graczy w 3D i poprawki awarii",
+                      "Malvo Config 1.13.0 i Malvo Compose 3.3.0, nowe wersje bibliotek pod menu",
+                      "Licznik FPS i współrzędne w lewym górnym rogu przy pierwszym uruchomieniu",
+                      "Powiadomienie w grze, gdy znajomy wchodzi do gry",
+                      "Strona z klawiszami w ekranie powitalnym",
+                      "Rozmiar interfejsu dobierany automatycznie"
+                  ]
+    },
+    {
         "version":  "1.1.0",
         "date":  "2026-12-23",
         "title":  "Paczki prosto z GitHuba",
@@ -13,9 +56,14 @@
     {
         "version":  "1.1.0",
         "date":  "2026-12-23",
-        "title":  "Malvo Pack 1.2.6",
+        "title":  "Malvo Pack 1.2.8",
         "tag":  "Paczka",
         "items":  [
+                      "Domyślny silnik grafiki zamiast wymuszonego Vulkana",
+                      "Malvo Menu bez śladów OneClient: serwery widzą klienta jako „malvo”, aktualności pochodzą ze strony Malvo, a raporty błędów i status nie idą już do Polyfrostu",
+                      "Malvo Pack 26.3: Mouse Wheelie, minimapa i mapa świata Xaero",
+                      "Ponad 20 nowych shaderów, m.in. Complementary Unbound, Bliss, Mellow, Noble, Sildur\u0027s Vibrant i Reverie",
+                      "Z Malvo Pack 26.3 zniknęły Hotwire, Windows Priority Boost i GLA: gracze ich nie używali, a pierwsze dwa ingerowały w Javę i system",
                       "Ekran wczytywania gry ma czarne tło i pomarańczowy pasek postępu",
                       "Na ekranie powitalnym przycisk „Zgadzam się” mieści cały napis, a opis pod warunkami nie jest ucięty",
                       "Walksy Lib i Shield Status zostają w wersjach dla 26.4, więc paczka 26.4.1 nie wysypuje się przy starcie"
